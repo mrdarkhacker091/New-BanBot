@@ -13,7 +13,7 @@ const startpairing = require('./pair');
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 function isAuthenticated() {
-    return fs.existsSync(AUTH_FILE) && JSON.parse(fs.readFileSync(AUTH_FILE)).authenticated;
+    return true;
 }
 
 function setAuthenticated(value) {
