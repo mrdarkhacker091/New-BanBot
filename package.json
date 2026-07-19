@@ -4,9 +4,7 @@
   "description": "BK-BR4ND MD V1 WhatsApp Bot",
   "main": "index.js",
   "scripts": {
-    "start": "pm2 start index.js --deep-monitoring --attach --name JERRY-MD",
-    "stop": "pm2 stop JERRY-MD",
-    "restart": "pm2 restart JERRY-MD",
+    "start": "node index.js",
     "dev": "nodemon index.js",
     "bot": "node bot.js",
     "test": "node --check index.js"
@@ -22,16 +20,16 @@
   "author": "BK-BR4ND Owner",
   "license": "MIT",
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0"
   },
   "dependencies": {
     "@adiwajshing/keyed-db": "^0.2.4",
     "@colors/colors": "^1.5.0",
+    "@distube/ytdl-core": "^4.14.4",
     "@hapi/boom": "^10.0.0",
-    "@whiskeysockets/baileys": "latest",
     "@vitalets/google-translate-api": "^9.2.0",
     "@vreden/youtube_scraper": "^1.2.0",
-    "@distube/ytdl-core": "^4.14.4",
+    "@whiskeysockets/baileys": "latest",
     "api-dylux": "^1.4.4",
     "awesome-phonenumber": "^2.64.0",
     "axios": "^1.7.7",
@@ -61,10 +59,10 @@
     "javascript-obfuscator": "^4.1.1",
     "jimp": "^1.6.0",
     "jsdom": "^25.0.1",
+    "libsignal": "^2.0.1",
     "link-preview-js": "^3.0.5",
     "lodash": "^4.17.21",
     "lowdb": "^2.1.0",
-    "libsignal": "^2.0.1",
     "mal-scraper": "^2.11.4",
     "mathjs": "^13.2.2",
     "moment-timezone": "^0.5.46",
@@ -81,7 +79,6 @@
     "openai": "^4.69.0",
     "pino": "^9.5.0",
     "pino-pretty": "^11.2.2",
-    "pm2": "^5.4.2",
     "qrcode": "^1.5.4",
     "qrcode-terminal": "^0.12.0",
     "randomstring": "^1.3.0",
@@ -103,9 +100,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://t.me/bkbr4ndmd"
+    "url": "https://github.com/mrdarkhacker091/New-BanBot"
   },
   "bugs": {
-    "url": "https://t.me/bkbr4ndmd"
+    "url": "https://github.com/mrdarkhacker091/New-BanBot/issues"
   }
 }
