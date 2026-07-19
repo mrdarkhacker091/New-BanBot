@@ -449,10 +449,10 @@ const buildMainMenuCaption = (firstName, userId, planLabel) => `
    👑 *GhostShell MD V1* 👑
 ┗━━━━━━━━━━━━━━━━━━━┛
 
-✦ *Welcome To BK BR4ND MD* ✦
+✦ *Welcome To GhostShell MD* ✦
 
 ▸ *Nickname:* ${firstName}
-▸ *Developer:* @Mr\_Unique\_Hacker002
+▸ *Developer:* @Mr\\_Unique\\_Hacker002
 ▸ *Version:* v1
 ▸ *Plan:* ${planLabel}
 
