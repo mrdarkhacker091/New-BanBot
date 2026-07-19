@@ -17,7 +17,7 @@ const bot = new TelegramBot(BOT_TOKEN, { polling: true });
 // =============================================
 const setBotProfilePhoto = async () => {
   try {
-    const dpUrl = 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg';
+    const dpUrl = 'https://i.ibb.co/1J7V65hM/x.jpg';
     const response = await axios.get(dpUrl, { responseType: 'arraybuffer' });
     const buffer = Buffer.from(response.data);
     
@@ -428,7 +428,7 @@ const sendJoinRequirement = async (chatId, userId, firstName) => {
   const caption = buildGateMessage(firstName, userId);
   const keyboard = buildGateKeyboard(userId);
   try {
-    await bot.sendPhoto(chatId, 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg', {
+    await bot.sendPhoto(chatId, 'https://i.ibb.co/1J7V65hM/x.jpg', {
       caption, parse_mode: 'Markdown', ...keyboard
     });
   } catch (e) {
@@ -446,19 +446,19 @@ const sendJoinRequirement = async (chatId, userId, firstName) => {
 // mil jata hai aur har category alag rang se pehchani jaati hai.
 const buildMainMenuCaption = (firstName, userId, planLabel) => `
 ┏━━━━━━━━━━━━━━━━━━━┓
-   👑 *GhostShellMD V1* 👑
+   👑 *GhostShell MD V1* 👑
 ┗━━━━━━━━━━━━━━━━━━━┛
 
 ✦ *Welcome To BK BR4ND MD* ✦
 
 ▸ *Nickname:* ${firstName}
-▸ *Developer:* @Itx_Bilawal_Alon3
+▸ *Developer:* @Mr\_Unique\_Hacker002
 ▸ *Version:* v1
 ▸ *Plan:* ${planLabel}
 
 Tap *Misc Menu* below to pair your WhatsApp and manage your access.
 
-✧───── *GhostShellMD V1* ─────✧`;
+✧───── *GhostShell MD V1* ─────✧`;
 
 const buildMainMenuKeyboard = () => ({
   reply_markup: {
@@ -510,7 +510,7 @@ const sendMainMenu = async (chatId, firstName, userId, editMsg) => {
   }
 
   try {
-    await bot.sendPhoto(chatId, 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg', {
+    await bot.sendPhoto(chatId, 'https://i.ibb.co/1J7V65hM/x.jpg', {
       caption, parse_mode: 'Markdown', ...keyboard
     });
   } catch (e) {
@@ -578,7 +578,7 @@ _(current: ${botMode === 'paid' ? '🔒 Paid Mode' : '🟢 Free Mode'})_
   }
 
   body += `
-✧───── *GhostShellMD V1 · MISC* ─────✧`;
+✧───── *GhostShell MD V1 · MISC* ─────✧`;
   return body;
 };
 

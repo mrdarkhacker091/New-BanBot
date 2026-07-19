@@ -1,7 +1,7 @@
 {
-  "name": "BK BR4ND",
+  "name": "GhostShell",
   "version": "2.0.0",
-  "description": "BK-BR4ND MD V1 WhatsApp Bot",
+  "description": "GhostShell MD V1 WhatsApp Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
@@ -17,7 +17,7 @@
     "multi-session",
     "pairing-bot"
   ],
-  "author": "BK-BR4ND Owner",
+  "author": "❦ ᴍʀ ᴅᴀʀᴋ<\\>ʜᴀᴄᴋᴇʀ 🫟",
   "license": "MIT",
   "engines": {
     "node": ">=20.0.0"
