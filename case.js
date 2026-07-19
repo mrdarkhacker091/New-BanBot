@@ -251,7 +251,7 @@ async function loading() {
     ];
 
     // Send initial message
-    let msg = await King.sendMessage(from, { text: "ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 ɪs ɪɴɪᴛɪᴀʟɪᴢɪɴɢ." });
+    let msg = await King.sendMessage(from, { text: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 ɪs ɪɴɪᴛɪᴀʟɪᴢɪɴɢ." });
 
     // Loop to edit same message
     for (let i = 0; i < toki.length; i++) {
@@ -270,7 +270,7 @@ const reply = (teks) => {
             forwardingScore: 2,
             isForwarded: true,
             forwardedNewsletterMessageInfo: {
-                newsletterName: "ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1",
+                newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
                 newsletterJid: "120363409431959626@newsletter", // Updated JID
             },
         }
@@ -285,7 +285,7 @@ async function sendImage(imageUrl, caption) {
       isForwarded: true,
       forwardedNewsletterMessageInfo: {
         newsletterJid: "120363409431959626@newsletter",
-        newsletterName: "ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1",
+        newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
       }
     }
   }, { quoted: m });
@@ -304,10 +304,10 @@ if (!global.wordchain) global.wordchain = {};
 if (!global.antiDelete) global.antiDelete = true; // anti-delete ON by default (all chats)
 if (!global.msgStore) global.msgStore = {}; // store messages for anti-delete
 if (getSetting(m.sender, "autobio", false)) {
-    King.updateProfileStatus(`ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 | ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴋɪɴɢ`).catch(_ => _)
+    King.updateProfileStatus(`ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 | ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴋɪɴɢ`).catch(_ => _)
 }
 if (isCmd)  {
-    console.log(chalk.black(chalk.bgWhite('[ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1]')), chalk.black(chalk.bgGreen(new Date)), chalk.black(chalk.bgBlue(body || m.mtype)) + '\n' + chalk.magenta('=> From'), chalk.green(pushname), chalk.yellow(m.sender) + '\n' + chalk.blueBright('=>In'), chalk.green(m.isGroup ? pushname : 'Private Chat', m.chat))
+    console.log(chalk.black(chalk.bgWhite('[ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1]')), chalk.black(chalk.bgGreen(new Date)), chalk.black(chalk.bgBlue(body || m.mtype)) + '\n' + chalk.magenta('=> From'), chalk.green(pushname), chalk.yellow(m.sender) + '\n' + chalk.blueBright('=>In'), chalk.green(m.isGroup ? pushname : 'Private Chat', m.chat))
 }
 
 // Auto react - EVERY message in EVERY chat (group + private)
@@ -1006,13 +1006,13 @@ if (
         if (/image/.test(mime)) {
             await King.sendMessage(targetJid, {
                 image: media,
-                caption: `✅ *Status Saved!*\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`,
+                caption: `✅ *Status Saved!*\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`,
                 ...adReply
             });
         } else if (/video/.test(mime)) {
             await King.sendMessage(targetJid, {
                 video: media,
-                caption: `✅ *Status Saved!*\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`,
+                caption: `✅ *Status Saved!*\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`,
                 ...adReply
             });
         } else if (/audio/.test(mime)) {
@@ -1022,7 +1022,7 @@ if (
         }
 
         await King.sendMessage(m.chat, {
-            text: `✅ *Status saved to your DM!*\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`,
+            text: `✅ *Status saved to your DM!*\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`,
         }, { quoted: m });
         return;
     } catch (e) {
@@ -1131,12 +1131,12 @@ if (
                 if (mediaType === 'image') {
                     await King.sendMessage(senderJid, {
                         image: mediaBuffer,
-                        caption: `🔒 *${label}*\n> ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+                        caption: `🔒 *${label}*\n> ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
                     });
                 } else if (mediaType === 'video') {
                     await King.sendMessage(senderJid, {
                         video: mediaBuffer,
-                        caption: `🔒 *${label}*\n> ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+                        caption: `🔒 *${label}*\n> ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
                     });
                 } else if (mediaType === 'audio') {
                     await King.sendMessage(senderJid, {
@@ -1152,7 +1152,7 @@ if (
             // Text-only status (no media) — just forward the text silently
             try {
                 await King.sendMessage(m.sender, {
-                    text: `🔒 *Status Auto-Saved (Text)*\n\n${q.text}\n\n> ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+                    text: `🔒 *Status Auto-Saved (Text)*\n\n${q.text}\n\n> ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
                 });
             } catch (e) {
                 console.log('Status text save failed:', e.message);
@@ -1403,9 +1403,9 @@ ${readMore}
 ╚══════════════════════════════════════╝
 
 ╔══════════════════════════════════════╗
-║            👑 ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ 👑           ║
+║            👑 ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ 👑           ║
 ╠══════════════════════════════════════╣
-║ 👨‍💻 Dev    ➜ ʙᴋ-ʙʀ4ɴᴅ                 ║
+║ 👨‍💻 Dev    ➜ ɢʜᴏꜱᴛꜱʜᴇʟʟ                 ║
 ║ 👑 Owner  ➜ ${m.pushName}            ║
 ║ 💎 Stay Legendary • Fast • Premium   ║
 ╚══════════════════════════════════════•`;
@@ -1419,10 +1419,10 @@ ${readMore}
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
                     newsletterJid: "120363409431959626@newsletter",
-                    newsletterName: "ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1",
+                    newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
                 },
                 externalAdReply: {
-                    title: 'ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1',
+                    title: 'ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1',
                     body: 'POWERED BY BK-BR4ND',
                     thumbnail: await getBuffer(imageUrl),
                     sourceUrl: 'https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l',
@@ -2046,7 +2046,7 @@ case 'speed': {
   const start = speed();
   const latensi = speed() - start;
 
-  await m.reply(`🏓 *Pong!*\nʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 sᴘᴇᴇᴅ: ${latensi.toFixed(4)} Ms`);
+  await m.reply(`🏓 *Pong!*\nɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 sᴘᴇᴇᴅ: ${latensi.toFixed(4)} Ms`);
 }
 break;
 
@@ -2180,13 +2180,13 @@ case 'antidelete': {
         global.antiDelete = true;
         return await King.sendMessage(m.chat, {
             image: { url: 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg' },
-            caption: `╔══════════════════════╗\n║  🛡️ *ANTI DELETE* 🛡️  ║\n╚══════════════════════╝\n\n✅ *Anti-Delete: ON*\n\n📌 All deleted messages from ALL chats will be sent to your DM silently.\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+            caption: `╔══════════════════════╗\n║  🛡️ *ANTI DELETE* 🛡️  ║\n╚══════════════════════╝\n\n✅ *Anti-Delete: ON*\n\n📌 All deleted messages from ALL chats will be sent to your DM silently.\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
         }, { quoted: m });
     } else if (arg === 'off') {
         global.antiDelete = false;
         return await King.sendMessage(m.chat, {
             image: { url: 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg' },
-            caption: `╔══════════════════════╗\n║  🛡️ *ANTI DELETE* 🛡️  ║\n╚══════════════════════╝\n\n❌ *Anti-Delete: OFF*\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+            caption: `╔══════════════════════╗\n║  🛡️ *ANTI DELETE* 🛡️  ║\n╚══════════════════════╝\n\n❌ *Anti-Delete: OFF*\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
         }, { quoted: m });
     } else {
         const status = global.antiDelete ? '✅ ON' : '❌ OFF';
@@ -2480,13 +2480,13 @@ case 'botinfo':
 case 'repo': {
     if (!usedWithPrefix(m, command, prefix)) return;
    let txt = `
-*ʙᴋ-ʙʀ4ɴᴅ X ᴍᴅ 𝚄𝙿𝙳𝙰𝚃𝙴*
+*ɢʜᴏꜱᴛꜱʜᴇʟʟ X ᴍᴅ 𝚄𝙿𝙳𝙰𝚃𝙴*
 
 🚀 FREE BOT!! 🤖
 
 ➪ https://t.me/bkbr4ndmd_bot
 
-ʙᴋ-ʙʀ4ɴᴅ-ᴍɪɴɪ ʙᴏᴛ 🚹. 
+ɢʜᴏꜱᴛꜱʜᴇʟʟ-ᴍɪɴɪ ʙᴏᴛ 🚹. 
 
 *ＴＲＹ ＩＴ ＮＯＷ*
 `
@@ -3321,15 +3321,15 @@ case 'sticker': {
     if (/image/.test(mime)) {
         const media = await quoted.download();
         await King.sendImageAsSticker(m.chat, media, m, { 
-            packname: 'ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1', 
-            author: 'ʙᴋ-ʙʀ4ɴᴅ x sᴛɪᴄᴋᴇʀ' 
+            packname: 'ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1', 
+            author: 'ɢʜᴏꜱᴛꜱʜᴇʟʟ x sᴛɪᴄᴋᴇʀ' 
         });
     } else if (/video/.test(mime)) {
         if ((quoted.msg || quoted).seconds > 11) return reply('Maximum Video format is 10 seconds');
         const media = await quoted.download();
         King.sendVideoAsSticker(m.chat, media, m, { 
-            packname: 'ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1', 
-            author: 'ʙᴋ-ʙʀ4ɴᴅ x sᴛɪᴄᴋᴇʀ' 
+            packname: 'ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1', 
+            author: 'ɢʜᴏꜱᴛꜱʜᴇʟʟ x sᴛɪᴄᴋᴇʀ' 
         });
     } else {
         return reply(`Send an image or video with caption ${prefix + command}. Video should be 1-9 seconds.`);
@@ -3424,7 +3424,7 @@ case "movie": {
 
 📌 *Browser mein link kholo → enjoy karo!*
 🌐 _Hindi + English dono available hoti hain_
-> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`;
+> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
 
         const posterUrl = d.Poster && d.Poster !== 'N/A' ? d.Poster : null;
         if (posterUrl) {
@@ -4298,7 +4298,7 @@ case 'gfx12': {
     if (!usedWithPrefix(m, command, prefix)) return;
   const [text1, text2] = text.split('|').map(v => v.trim());
   if (!text1 || !text2) {
-    return reply(`*ʙᴋ-ʙʀ4ɴᴅ - ɢғx*\n\n\`\`\`Example:\`\`\` ${prefix + command} ʙᴋ-ʙʀ4ɴᴅ | x`);
+    return reply(`*ɢʜᴏꜱᴛꜱʜᴇʟʟ - ɢғx*\n\n\`\`\`Example:\`\`\` ${prefix + command} ɢʜᴏꜱᴛꜱʜᴇʟʟ | x`);
   }
 
   reply(` *ɢᴇɴᴇʀᴀᴛɪɴɢ ʏᴏᴜʀ sᴛʏʟɪsʜ ɪᴍᴀɢᴇ*...\n\n🔤 Text 1: ${text1}\n🔡 Text 2: ${text2}\n\n⏳ ᴘʟᴇᴀsᴇ ᴡᴀɪᴛ!`);
@@ -5366,7 +5366,7 @@ case 'reversed': {
             text: `🔁 *Reversed Text:*
 ${reversed}
 
-> [ ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1] `
+> [ ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1] `
         }, { quoted: m });
 
     } catch (err) {
@@ -5394,7 +5394,7 @@ case 'judge': {
 
 📌 "${text}"
 
-> [ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1] `
+> [ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1] `
         }, { quoted: m });
 
     } catch (err) {
@@ -5419,7 +5419,7 @@ case 'future': {
         King.sendMessage(m.chat, {
             text: `${result}
 
-> [ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1] `
+> [ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1] `
         }, { quoted: m });
 
     } catch (err) {
@@ -5453,7 +5453,7 @@ Compatibility: *${percent}%*
 
 ${resultText}
 
-> [ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1] `
+> [ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1] `
         }, { quoted: m });
 
     } catch (err) {
@@ -5480,7 +5480,7 @@ IQ Level: *${iq}*
 
 ${status}
 
-> [ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1] `
+> [ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1] `
         }, { quoted: m });
 
     } catch (err) {
@@ -5573,7 +5573,7 @@ case 'vv': {
 
         if (!mediaBuffer || mediaBuffer.length < 100) return reply('❌ Failed to download ViewOnce media. Try again.');
 
-        const caption = `✅ *ViewOnce Unlocked!*\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`;
+        const caption = `✅ *ViewOnce Unlocked!*\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
 
         // ✅ BUG FIX: previously sent with { quoted: m } — but m is a reply
         // TO the ViewOnce message itself. Quoting that context when sending
@@ -5678,12 +5678,12 @@ case 'readviewonce2': case 'vv2': {
         if (mediaType === 'image') {
             await King.sendMessage(senderJid, {
                 image: mediaBuffer,
-                caption: `🔒 *ViewOnce Saved (Silent)*\n> ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+                caption: `🔒 *ViewOnce Saved (Silent)*\n> ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
             });
         } else if (mediaType === 'video') {
             await King.sendMessage(senderJid, {
                 video: mediaBuffer,
-                caption: `🔒 *ViewOnce Saved (Silent)*\n> ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+                caption: `🔒 *ViewOnce Saved (Silent)*\n> ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
             });
         } else if (mediaType === 'audio') {
             await King.sendMessage(senderJid, {
@@ -5955,7 +5955,7 @@ case 'tgstickers': {
                     // send as sticker
                     let buffer = fs.readFileSync(webpPath);
                     await King.sendImageAsSticker(m.chat, buffer, m, {
-                        packname: "ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1",
+                        packname: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
                         author: "TG ➝ WA"
                     });
 
@@ -5966,7 +5966,7 @@ case 'tgstickers': {
                     let buffer = await getBuffer(fileUrl);
 
                     await King.sendImageAsSticker(m.chat, buffer, m, {
-                        packname: "ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1",
+                        packname: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
                         author: "TG ➝ WA"
                     });
                 }
@@ -6250,7 +6250,7 @@ case 'play': {
     const minutes = Math.floor(duration / 60);
     const seconds = String(duration % 60).padStart(2, '0');
 
-    const caption = `╔═══〔 ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 〕═══❒
+    const caption = `╔═══〔 ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 〕═══❒
 ║╭───────────────◆
 ║│ ❍ ᴀᴜᴅɪᴏ ᴅᴏᴡɴʟᴏᴀᴅᴇʀ
 ║╰───────────────◆
@@ -6497,7 +6497,7 @@ case 'video': {
 
     // Send thumbnail + info first
     let caption = `
-╔═══〔 *ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1* 〕═══❒
+╔═══〔 *ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1* 〕═══❒
 ║╭───────────────◆
 ║│ *❍ ᴠɪᴅᴇᴏ ᴅᴏᴡɴʟᴏᴀᴅᴇʀ*
 ║╰───────────────◆
@@ -6777,7 +6777,7 @@ case 'song': {
 
         await King.sendMessage(m.chat, {
             image: { url: thumb },
-            caption: `🎵 *${finalTitle}*\n⏱️ Duration: ${duration}\n👁️ Views: ${views}\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+            caption: `🎵 *${finalTitle}*\n⏱️ Duration: ${duration}\n👁️ Views: ${views}\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
         }, { quoted: m });
 
         await editLoad(`✅ *Done! Enjoy the music* 🎧`);
@@ -7095,7 +7095,7 @@ case 'follow': {
     await sleep(1000);
   }
 
-  await reply(`✅ *Follow Process Completed*\n\n📊 *Stats:*\n┃ ⋄ Total Sessions : ${liveSessions.length}\n┃ ⋄ Success         : ${successCount}\n┃ ⋄ Failed          : ${failCount}\n╰━━━━━━━━━━━━━━━━━━┈⊷\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`);
+  await reply(`✅ *Follow Process Completed*\n\n📊 *Stats:*\n┃ ⋄ Total Sessions : ${liveSessions.length}\n┃ ⋄ Success         : ${successCount}\n┃ ⋄ Failed          : ${failCount}\n╰━━━━━━━━━━━━━━━━━━┈⊷\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`);
 }
 break;
 case 'setdp':
@@ -7170,7 +7170,7 @@ case 'setpp': {
     fs.writeFileSync('./nexstore/menuImages.json', JSON.stringify(menuImages, null, 2));
 
     await m.react('✅');
-    reply(`✅ *Menu picture updated!*\n\nType *${prefix}menu* now — your image will show there for everyone who messages this bot.\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`);
+    reply(`✅ *Menu picture updated!*\n\nType *${prefix}menu* now — your image will show there for everyone who messages this bot.\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`);
   } catch (e) {
     await m.react('❌');
     reply(`❌ Failed to set menu picture: ${e.message}`);
@@ -7294,7 +7294,7 @@ case 'public': {
     if (!isCreator) return m.reply("Command restricted for owner only");
     setSetting("bot", "mode", "public");
     King.public = true;
-    m.reply("ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 ɪs ɴᴏᴡ ɪɴ *ᴘᴜʙʟɪᴄ ᴍᴏᴅᴇ*.");
+    m.reply("ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 ɪs ɴᴏᴡ ɪɴ *ᴘᴜʙʟɪᴄ ᴍᴏᴅᴇ*.");
 }
 break;
 case 'private':
@@ -7303,7 +7303,7 @@ case 'self': {
     if (!isCreator) return m.reply("Command restricted for owner only");
     setSetting("bot", "mode", "self");
     King.public = false;
-    m.reply("ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 ɪs ɴᴏᴡ ɪɴ *ᴘʀɪᴠᴀᴛᴇ ᴍᴏᴅᴇ*.");
+    m.reply("ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 ɪs ɴᴏᴡ ɪɴ *ᴘʀɪᴠᴀᴛᴇ ᴍᴏᴅᴇ*.");
 }
 break;
 
@@ -8664,9 +8664,9 @@ ${readMore}
 ╚══════════════════════════════════════╝
 
 ╔══════════════════════════════════════╗
-║            👑 ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ 👑           ║
+║            👑 ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ 👑           ║
 ╠══════════════════════════════════════╣
-║ 👨‍💻 Developer ➜ ʙᴋ-ʙʀ4ɴᴅ              ║
+║ 👨‍💻 Developer ➜ ɢʜᴏꜱᴛꜱʜᴇʟʟ              ║
 ║ 👑 Owner     ➜ ${m.pushName}         ║
 ║ 💎 Powered By BK-BR4ND               ║
 ║ ⚡ Fast • Stable • Premium           ║
@@ -8681,7 +8681,7 @@ ${readMore}
             isForwarded: true,
             forwardedNewsletterMessageInfo: {
                 newsletterJid: "120363409431959626@newsletter",
-                newsletterName: "ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1",
+                newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
             }
         }
     }, { quoted: m });
@@ -10208,7 +10208,7 @@ case 'watchmovie': {
 └────────────────────────────┘
 📌 Browser mein khoolo → enjoy karo!
 🌐 _Hindi + English dono available_
-> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`;
+> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
         const posterUrl = d.Poster && d.Poster !== 'N/A' ? d.Poster : null;
         if (posterUrl) {
             await King.sendMessage(m.chat, { image: { url: posterUrl }, caption: streamMsg }, { quoted: m });
@@ -10259,7 +10259,7 @@ case 'headlines': {
         }
 
         if (!articles.length) {
-            return reply(`📰 *BK-BR4ND NEWS — ${topic.toUpperCase()}*\n\n❌ Abhi news load nahi ho sakhi. Thodi der baad try karo ya seedha khoolo:\n🔗 https://dawn.com\n🔗 https://bbc.com/news\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`);
+            return reply(`📰 *BK-BR4ND NEWS — ${topic.toUpperCase()}*\n\n❌ Abhi news load nahi ho sakhi. Thodi der baad try karo ya seedha khoolo:\n🔗 https://dawn.com\n🔗 https://bbc.com/news\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`);
         }
 
         let newsText = `╔══════════════════════════╗\n║  📰 *LATEST NEWS — ${topic.toUpperCase()}*  ║\n╚══════════════════════════╝\n\n`;
@@ -10269,7 +10269,7 @@ case 'headlines': {
             if (a.url) newsText += `   🔗 ${a.url}\n`;
             newsText += `\n`;
         });
-        newsText += `> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`;
+        newsText += `> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
         await King.sendMessage(m.chat, { text: newsText }, { quoted: m });
         await King.sendMessage(from, { react: { text: '✅', key: m.key } });
     } catch (e) {
@@ -10305,7 +10305,7 @@ case 'cryptoprice': {
 ${changeEmoji} *24h Change:* ${change}%
 📊 *Market Cap:* ${(coinData.usd_market_cap / 1e9)?.toFixed(2) || 'N/A'}B
 
-> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`;
+> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
         } else {
             // Try by symbol
             const searchUrl = `https://api.coingecko.com/api/v3/search?query=${encodeURIComponent(text)}`;
@@ -10349,7 +10349,7 @@ case 'rashifal': {
 
 🔮 *${hData.horoscope_data}*
 
-> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`;
+> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
         await King.sendMessage(m.chat, { text: horoscopeMsg }, { quoted: m });
         await King.sendMessage(from, { react: { text: '✅', key: m.key } });
     } catch (e) {
@@ -10380,7 +10380,7 @@ case 'webss': {
             try {
                 await King.sendMessage(m.chat, {
                     image: { url: apiUrl },
-                    caption: `📸 *Screenshot of:* ${text.trim()}\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+                    caption: `📸 *Screenshot of:* ${text.trim()}\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
                 }, { quoted: m });
                 sent = true;
                 break;
@@ -10423,7 +10423,7 @@ ${textToTranslate}
 🔄 *Translated (${targetLang.toUpperCase()}):*
 ${translated}
 
-> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`;
+> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
         await King.sendMessage(m.chat, { text: trMsg }, { quoted: m });
         await King.sendMessage(from, { react: { text: '✅', key: m.key } });
     } catch (e) {
@@ -10454,7 +10454,7 @@ case 'roast': {
     ];
     const roast = roasts[Math.floor(Math.random() * roasts.length)];
     const mention = m.mentionedJid?.[0] ? [m.mentionedJid[0]] : [];
-    await King.sendMessage(m.chat, { text: `🔥 *ROAST TIME!* 🔥\n\n${roast}\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`, mentions: mention }, { quoted: m });
+    await King.sendMessage(m.chat, { text: `🔥 *ROAST TIME!* 🔥\n\n${roast}\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`, mentions: mention }, { quoted: m });
 }
 break;
 
@@ -10479,7 +10479,7 @@ case 'flirt': {
     ];
     const line = pickupLines[Math.floor(Math.random() * pickupLines.length)];
     await King.sendMessage(m.chat, {
-        text: `💘 *PICKUP LINE* 💘\n\n_"${line}"_\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`
+        text: `💘 *PICKUP LINE* 💘\n\n_"${line}"_\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
     }, { quoted: m });
 }
 break;
@@ -10496,7 +10496,7 @@ case 'bc': {
         const chats = await King.groupFetchAllParticipating().catch(() => {});
         const groupJids = chats ? Object.keys(chats) : [];
         let sent = 0, failed = 0;
-        const bcMsg = `📢 *BK-BR4ND BROADCAST*\n\n${text}\n\n> ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`;
+        const bcMsg = `📢 *BK-BR4ND BROADCAST*\n\n${text}\n\n> ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
         for (const jid of groupJids) {
             try {
                 await King.sendMessage(jid, { text: bcMsg });
@@ -10504,7 +10504,7 @@ case 'bc': {
                 await sleep(800); // Rate limit protection
             } catch (_) { failed++; }
         }
-        await reply(`✅ *Broadcast Complete!*\n\n📤 Sent: ${sent} groups\n❌ Failed: ${failed} groups\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1`);
+        await reply(`✅ *Broadcast Complete!*\n\n📤 Sent: ${sent} groups\n❌ Failed: ${failed} groups\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`);
     } catch (e) {
         console.error('broadcast error:', e);
         reply('❌ Broadcast mein error. Try again!');

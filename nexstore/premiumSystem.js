@@ -1,5 +1,5 @@
 // ============================================================
-// Premium / Reseller / Free-Paid Mode system for BK-BR4ND MD V1
+// Premium / Reseller / Free-Paid Mode system for GhostShell MD V1
 // Controls who is authorized to run /pair (pairing) once the
 // bot owner switches the bot into "paid" mode.
 // ============================================================

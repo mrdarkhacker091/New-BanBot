@@ -46,9 +46,9 @@ let userIDs = new Set();
 
 // WhatsApp Channels - Click Track System
 const WA_CHANNELS = {
-  main:   'https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l',
-  backup: 'https://whatsapp.com/channel/0029Vb8OX8rDJ6H8BLry6V1d',
-  group:  'https://chat.whatsapp.com/LXfTWEMESpj2zt7X8lNKhr'
+  main:   'https://whatsapp.com/channel/0029VbDb8rj2ER6gbPAYh90B',
+  backup: 'https://whatsapp.com/channel/0029VbDLBvT89innFHdNZe0s',
+  group:  'https://chat.whatsapp.com/CWMrXsL9bYLC88ugmCu7bP?s=cl&p=a&ilr=4'
 };
 
 // Track which buttons user has clicked (stored in memory + file)
@@ -119,7 +119,7 @@ const isFullyVerified = async (userId) => {
 
 // Social media links
 const SOCIAL_LINKS = {
-  whatsapp: 'https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l',// whatsapp channel
+  whatsapp: 'https://whatsapp.com/channel/0029VbDb8rj2ER6gbPAYh90B',// whatsapp channel
     telegram_channels: [
   'https://t.me/theworldhackers',//channel 1
   'https://t.me/Darkhacker_Channel',// backup channel
@@ -143,7 +143,7 @@ const SOCIAL_LINKS = {
   };
 
 // ============================================================
-// ✅ FORCE-JOIN GATE — BK-BR4ND MD V1 (new stylish /start flow)
+// ✅ FORCE-JOIN GATE — GhostShellMD V1 (new stylish /start flow)
 // 3 WhatsApp buttons (click-tracked only) + 2 Telegram buttons
 // (real membership verified via getChatMember). Verify unlocks menu.
 // ============================================================
@@ -170,7 +170,7 @@ const exists = async (filePath) => {
 };
 
 const loadAdminIDs = async () => {
-  const ownerID = '8854936887';
+  const ownerID = '2349014764711';
   const defaultAdmins = [ownerID];
 
   if (!(await exists(adminFilePath))) {
@@ -379,7 +379,7 @@ const buildGateMessage = (firstName, clicked) => {
 
   const caption =
 `┏━━━━━━━━━━━━━━━━━━━┓
-   👑 *BK-BR4ND MD V1* 👑
+   👑 *GhostShellMD V1* 👑
 ┗━━━━━━━━━━━━━━━━━━━┛
 
 ✨ *Hello, ${firstName}!* ✨
@@ -401,7 +401,7 @@ Join *all 5* below, then tap *✅ VERIFY* to unlock the menu.
 🔒 *Status:* Pending Approval
 ✨ _Awaiting your confirmation..._
 
-✧───── *BK-BR4ND MD V1* ─────✧`;
+✧───── *GhostShellMD V1* ─────✧`;
 
   return caption;
 };
@@ -446,7 +446,7 @@ const sendJoinRequirement = async (chatId, userId, firstName) => {
 // mil jata hai aur har category alag rang se pehchani jaati hai.
 const buildMainMenuCaption = (firstName, userId, planLabel) => `
 ┏━━━━━━━━━━━━━━━━━━━┓
-   👑 *BK-BR4ND MD V1* 👑
+   👑 *GhostShellMD V1* 👑
 ┗━━━━━━━━━━━━━━━━━━━┛
 
 ✦ *Welcome To BK BR4ND MD* ✦
@@ -458,7 +458,7 @@ const buildMainMenuCaption = (firstName, userId, planLabel) => `
 
 Tap *Misc Menu* below to pair your WhatsApp and manage your access.
 
-✧───── *BK-BR4ND MD V1* ─────✧`;
+✧───── *GhostShellMD V1* ─────✧`;
 
 const buildMainMenuKeyboard = () => ({
   reply_markup: {
@@ -578,7 +578,7 @@ _(current: ${botMode === 'paid' ? '🔒 Paid Mode' : '🟢 Free Mode'})_
   }
 
   body += `
-✧───── *BK-BR4ND MD V1 · MISC* ─────✧`;
+✧───── *GhostShellMD V1 · MISC* ─────✧`;
   return body;
 };
 
@@ -590,7 +590,7 @@ const buildMiscMenuKeyboard = () => ({
   }
 });
 
-const MISC_MENU_IMAGE = 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg';
+const MISC_MENU_IMAGE = 'https://i.ibb.co/1J7V65hM/x.jpg';
 
 const sendMiscMenu = async (chatId, userId, editMsg) => {
   const role = await getUserRole(userId);
@@ -655,7 +655,7 @@ bot.onText(/^\/(?:repair?R|pair)\s*$/i, requireMembership((msg) => {
   const chatId = msg.chat.id;
   bot.sendMessage(
     chatId,
-    'To proceed enter a phone number in the format: /pair 92xxxxxxxx',
+    'To proceed enter a phone number in the format: /pair 2349014764711',
      { 
       parse_mode: 'Markdown',
       reply_markup: {
@@ -685,7 +685,7 @@ bot.onText(/\/(?:repair?R|pair) (.+)/i, requireMembership(async (msg, match) => 
     }
 
     if (!text || /[a-z]/i.test(text)) {
-      return bot.sendMessage(chatId, 'To proceed enter a phone number in the format: /pair 92xxxxxxxx',
+      return bot.sendMessage(chatId, 'To proceed enter a phone number in the format: /pair 2349014764711',
       { 
       parse_mode: 'Markdown',
       reply_markup: {
@@ -887,7 +887,7 @@ To connect again:
 // Handle bare /deletepair command (also accepts /delpair alias)
 bot.onText(/^\/(?:deletepair|delpair)\s*$/i, requireMembership((msg) => {
   const chatId = msg.chat.id;
-  bot.sendMessage(chatId, 'To proceed enter a phone number in the format: /delpair 92xxxxxxxx',
+  bot.sendMessage(chatId, 'To proceed enter a phone number in the format: /delpair 2349014764711',
         { 
       parse_mode: 'Markdown',
       reply_markup: {
@@ -1462,7 +1462,7 @@ bot.onText(/\/stats$/, async (msg) => {
       : '┃   (none)';
 
     bot.sendMessage(chatId, `⚄︎═══════════════════⚄︎
-┃ 📊 BK-BR4ND MD V1 STATS
+┃ 📊 GhostShellMD V1 STATS
 ┃
 ┃ Total Users     : ${totalUsers}
 ┃ Live Connected  : ${liveCount} ✅
@@ -1748,7 +1748,7 @@ bot.onText(/\/cast (.+)/, async (msg, match) => {
     try {
       await bot.sendMessage(
         users[i],
-        `⚄︎═══════════════════⚄︎\n┃ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 ʙʀᴏᴀᴅᴄᴀsᴛ:\n┃ ${message}\n┃ \n⚄︎═══════════════════⚄︎`,
+        `⚄︎═══════════════════⚄︎\n┃ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 ʙʀᴏᴀᴅᴄᴀsᴛ:\n┃ ${message}\n┃ \n⚄︎═══════════════════⚄︎`,
         {
           reply_markup: {
             inline_keyboard: [
@@ -1946,9 +1946,9 @@ Then come back and try /pair`,
 `✅ *Verified! Full access granted.*
 
 Now send your WhatsApp number:
-\`/pair 92xxxxxxxxxx\`
+\`/pair 2348108324742\`
 
-Example: \`/pair 923001234567\``,
+Example: \`/pair 2348108324742\``,
         { parse_mode: 'Markdown' }
       );
     }
@@ -1989,7 +1989,7 @@ Example: \`/pair 923001234567\``,
     
     const caption = `
 ╔══════════════════════════╗
-║  ℹ️ *BK-BR4ND MD V1 HELP* ℹ️  ║
+║  ℹ️ *GhostShellMD V1 HELP* ℹ️  ║
 ╚══════════════════════════╝
 
 ╔══════════════════════════╗
@@ -2014,23 +2014,23 @@ Example: \`/pair 923001234567\``,
 ║    📢 CHANNELS & GROUP   ║
 ╠══════════════════════════╣
 ║ 📲 WA Main Channel:
-║ https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l
+║ https://whatsapp.com/channel/0029VbDb8rj2ER6gbPAYh90B
 ║
 ║ 📲 WA Backup Channel:
-║ https://whatsapp.com/channel/0029Vb8OX8rDJ6H8BLry6V1d
+║ https://whatsapp.com/channel/0029VbDLBvT89innFHdNZe0s
 ║
 ║ 👥 WA Group:
-║ https://chat.whatsapp.com/LXfTWEMESpj2zt7X8lNKhr
+║ https://chat.whatsapp.com/CWMrXsL9bYLC88ugmCu7bP?s=cl&p=a&ilr=4
 ╚══════════════════════════╝
 
-💎 *BK-BR4ND MD V1* 💎`;
+💎 *GhostShellMD V1* 💎`;
 
 const keyboard = {
     reply_markup: {
       inline_keyboard: [
-        [{ text: '📢 ᴡᴀ ᴄʜᴀɴɴᴇʟ (ᴍᴀɪɴ)', url: 'https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l' }],
-        [{ text: '📢 ᴡᴀ ᴄʜᴀɴɴᴇʟ (ʙᴀᴄᴋᴜᴘ)', url: 'https://whatsapp.com/channel/0029Vb8OX8rDJ6H8BLry6V1d' }],
-        [{ text: '👥 ᴡᴀ ɢʀᴏᴜᴘ', url: 'https://chat.whatsapp.com/LXfTWEMESpj2zt7X8lNKhr' }],
+        [{ text: '📢 ᴡᴀ ᴄʜᴀɴɴᴇʟ (ᴍᴀɪɴ)', url: 'https://whatsapp.com/channel/0029VbDb8rj2ER6gbPAYh90B' }],
+        [{ text: '📢 ᴡᴀ ᴄʜᴀɴɴᴇʟ (ʙᴀᴄᴋᴜᴘ)', url: 'https://whatsapp.com/channel/0029VbDLBvT89innFHdNZe0s' }],
+        [{ text: '👥 ᴡᴀ ɢʀᴏᴜᴘ', url: 'https://chat.whatsapp.com/CWMrXsL9bYLC88ugmCu7bP?s=cl&p=a&ilr=4' }],
         [
           { text: '📡 ᴛɢ ᴄʜᴀɴɴᴇʟ', url: SOCIAL_LINKS.channel1 },
           { text: '💬 ᴛɢ ɢʀᴏᴜᴘ', url: SOCIAL_LINKS.group1 }

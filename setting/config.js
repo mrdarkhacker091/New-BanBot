@@ -1,37 +1,37 @@
 const fs = require('fs')
 
-global.owner = "923710900834" //owner number
-global.footer = "BK-BR4ND MD V1" //footer section
+global.owner = "2349014764711" //owner number
+global.footer = "GhostShell MD V1" //footer section
 global.status = false //\"self/public\" section of the bot
 global.prefa = ['','!','.',',','🐤','🗿']
-global.owner = ['92']
+global.owner = ['234']
 global.xprefix = '.'
-global.gambar = "https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg"
-global.OWNER_NAME = "Bilawal khan" //
+global.gambar = "https://i.ibb.co/1J7V65hM/x.jpg"
+global.OWNER_NAME = "❦ ᴍʀ ᴅᴀʀᴋ<\\>ʜᴀᴄᴋᴇʀ 🫟" //
 global.DEVELOPER = ["923710900834"] //
-global.BOT_NAME = "BK-BR4ND MD V1"
-global.bankowner = "BK-BR4ND MD V1"
-global.creatorName = "BK-BR4ND MD V1"
-global.ownernumber = '923710900834'  //creator number
+global.BOT_NAME = "GhostShell MD V1"
+global.bankowner = "GhostShell MD V1"
+global.creatorName = "GhostShell MD V1"
+global.ownernumber = '2349014764711'  //creator number
 global.location = "Pakistan"
 global.prefa = ['','!','.','#','&']
 //================DO NOT CHANGE OR YOU'LL GET AN ERROR=============\
-global.footer = "BK-BR4ND MD V1" //footer section
-global.link = "https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l"
+global.footer = "GhostShell MD V1" //footer section
+global.link = "https://whatsapp.com/channel/0029VbDLBvT89innFHdNZe0s"
 global.autobio = true //auto update bio
-global.botName = "BK-BR4ND MD V1"
+global.botName = "GhostShell MD V1"
 global.version = "1.0.1"
-global.botname = "BK-BR4ND MD V1"
-global.author = "BK-BR4ND MD V1"
+global.botname = "GhostShell MD V1"
+global.author = "GhostShell MD V1"
 global.themeemoji = "🔥"
-global.wagc = 'https://chat.whatsapp.com/LXfTWEMESpj2zt7X8lNKhr?s=cl&p=a&mlu=1'
-global.thumbnail = 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg'
+global.wagc = 'https://chat.whatsapp.com/CWMrXsL9bYLC88ugmCu7bP?s=cl&p=a&ilr=4'
+global.thumbnail = 'https://i.ibb.co/1J7V65hM/x.jpg'
 global.richpp = ' '
-global.packname = "Sticker By BK-BR4ND MD V1"
-global.author = "BK-BR4ND MD V1"
-global.creator = "923710900834@s.whatsapp.net"
-global.ownername = 'BK-BR4ND MD V1' 
-global.onlyowner = `Notice ⚠️: Only BK-BR4ND Owner Can Use This Command 🔥`
+global.packname = "Sticker By GhostShell MD V1"
+global.author = "GhostShell MD V1"
+global.creator = "2349014764711@s.whatsapp.net"
+global.ownername = 'GhostShell MD V1' 
+global.onlyowner = `Notice ⚠️: Only GhostShell Owner Can Use This Command 🔥`
   // reply 
 global.database = `*To Exist In The Database Contact The Owner of this bot*`
   global.mess = {
@@ -68,5 +68,5 @@ global.autoswview = true //auto view status/story
 // Hot-reload watcher removed: races in-progress file writes during uploads,
 // causing crashes. Restart the bot manually after editing this file.
 
-//Property of BK-BR4ND MD V1
-//owner number:+923710900834
+//Property of GhostShell MD V1
+//owner number:+2349014764711

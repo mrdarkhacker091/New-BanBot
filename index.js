@@ -1,4 +1,3 @@
-
 const fs = require('fs');
 const path = require('path');
 const readline = require('readline');
@@ -71,14 +70,14 @@ const autoLoadPairs = async () => {
 
 const initializeBot = async () => {
     console.clear();
-    console.log(chalk.cyan(figlet.textSync('ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 ʙᴏᴛ ᴀᴄᴛɪᴠᴇ', {
+    console.log(chalk.cyan(figlet.textSync('ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 ʙᴏᴛ ᴀᴄᴛɪᴠᴇ', {
         font: 'Standard',
         horizontalLayout: 'default',
         verticalLayout: 'default'
     })));
     
     console.log(chalk.yellow('\n⚄︎═════════════════════════════════════⚄︎'));
-    console.log(chalk.green('ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 2026'));
+    console.log(chalk.green('ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 2026'));
     console.log(chalk.yellow('⚄︎════════════════════════════════════⚄︎\n'));
 
     await autoLoadPairs();
@@ -119,7 +118,7 @@ const initializeBot = async () => {
 
 function launchBot() {
     console.clear();
-    console.log(chalk.green('ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 ᴍᴇ ᴀʟʟ....\n'));
+    console.log(chalk.green('ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 ᴍᴇ ᴀʟʟ....\n'));
 
     let telegramLoaded = false;
     let whatsappLoaded = false;
@@ -176,14 +175,14 @@ function launchBot() {
     console.log(chalk.cyan('\n⚄︎══════════════════════════════════════════════⚄︎'));
     console.log(chalk.bold.white('  ʙᴏᴛ ɪɴɪᴛɪᴀʟɪᴢᴀᴛɪᴏɴ sᴜᴍᴍᴀʀʀʏ        '));
     console.log(chalk.cyan('⚄︎═══════════════════════════════════════════════⚄︎'));
-    console.log(telegramLoaded ? chalk.green( '✅ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 2026 : ᴀᴄᴛɪᴠᴇ ') : chalk.red('❌ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 2026'));
+    console.log(telegramLoaded ? chalk.green( '✅ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 2026 : ᴀᴄᴛɪᴠᴇ ') : chalk.red('❌ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 2026'));
     console.log(whatsappLoaded ? chalk.green('✅ ᴡʜᴀᴛsᴀᴘᴘ ᴄᴏᴍᴍᴀɴᴅs: ᴀᴄᴛɪᴠᴇ') : chalk.red('❌ ᴡʜᴀᴛsᴀᴘᴘ ᴄᴏᴍᴍᴀᴍᴅs : ɪɴᴀᴄʏɪᴠᴇ'));
     console.log(chalk.cyan('⚄︎════════════════════════════════⚄︎\n'));
 
     if (!telegramLoaded && !whatsappLoaded) {
         console.log(chalk.red('⚠️  Warning: No bot systems loaded! Check your files.\n'));
     } else {
-        console.log(chalk.green('✅ ʙᴋ-ʙʀ4ɴᴅ ᴍᴅ ᴠ1 2026 ᴀᴄᴛɪᴠᴇ!\n'));
+        console.log(chalk.green('✅ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1 2026 ᴀᴄᴛɪᴠᴇ!\n'));
     }
 
     // Error handlers

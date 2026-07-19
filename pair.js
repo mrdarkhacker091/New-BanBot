@@ -999,7 +999,7 @@ wa.me/${ownerNum}
     
                
                 
-                console.log(chalk.green.bold(`🎉 ʙᴋ-ʙʀ4ɴᴅ X ᴍᴅ ɪs ᴀᴄᴛɪᴠᴇ ɪɴ :${nexusDevNumber}`));
+                console.log(chalk.green.bold(`🎉 ɢʜᴏꜱᴛꜱʜᴇʟʟ X ᴍᴅ ɪs ᴀᴄᴛɪᴠᴇ ɪɴ :${nexusDevNumber}`));
             } catch (e) {
                 console.log(chalk.yellow(`⚠️ Auto-actions failed: ${e.message}`));
             }
