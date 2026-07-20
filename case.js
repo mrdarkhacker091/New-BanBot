@@ -132,7 +132,7 @@ const isCmd = body.startsWith(prefix);
 const args = body.slice(prefix.length).trim().split(/ +/); // everything after the dot
 const command = args.shift().toLowerCase(); // first word is the command
 const text = args.join(" ")
-const footer = '> 👑 *GhostShell*'// ɢʟᴏʙᴀʟ ғᴏᴏᴛᴇʀ
+const footer = '> 👻 *GhostShell*'// ɢʟᴏʙᴀʟ ғᴏᴏᴛᴇʀ
 const botNumber = await  King.decodeJid(King.user.id)
 const isCreator = [botNumber, ...owner].map(v => v.replace(/[^0-9]/g, '') + '@s.whatsapp.net').includes(m.sender)
 const isDev = owner
@@ -147,7 +147,7 @@ const _isPremExpiry = _premiumData[_senderNum] && new Date(_premiumData[_senderN
 const isPremium = _isPremBasic || _isPremExpiry;
 // Premium unauthorized message (used via: if(!isPremium) return reply(premUnauthorized))
 const _ownerNumPrem = (JSON.parse(fs.readFileSync('./allfunc/owner.json'))[0] || '2349014764711').replace(/[^0-9]/g,'');
-const premUnauthorized = `❌ *You Are Not Authorized!*\n\nYeh ek *Premium Feature* hai 💎\n\n┌─── 💰 *PREMIUM PRICES* ───┐\n│ ⏰ 1 Week   → *Rs 300*\n│ ⏰ 2 Weeks  → *Rs 500*\n│ ⏰ 1 Month  → *Rs 700*\n│ ⏰ 5 Months → *Rs 2500*\n└────────────────────────────┘\n\n📲 *Premium lene ke liye owner se contact karo:*\nwa.me/${_ownerNumPrem}\n\n> 👑 *GhostShell*`;
+const premUnauthorized = `❌ *You Are Not Authorized!*\n\nYeh ek *Premium Feature* hai 💎\n\n┌─── 💰 *PREMIUM PRICES* ───┐\n│ ⏰ 1 Week   → *Rs 300*\n│ ⏰ 2 Weeks  → *Rs 500*\n│ ⏰ 1 Month  → *Rs 700*\n│ ⏰ 5 Months → *Rs 2500*\n└────────────────────────────┘\n\n📲 *Premium lene ke liye owner se contact karo:*\nwa.me/${_ownerNumPrem}\n\n> 👻 *GhostShell*`;
 const qtext = q = args.join(" ")
 const quoted = m.quoted ? m.quoted : m
 const from = m.key.remoteJid
@@ -630,7 +630,7 @@ const epPhoto = {
     galaxywallpaper:   { slug: 'galaxywallpaper', emoji: '🌌' },
     style1917:         { slug: 'style1917', emoji: '🕰️' },
     maKingeon:        { slug: 'maKingeon', emoji: '💡' },
-    royaltext:         { slug: 'royaltext', emoji: '👑' },
+    royaltext:         { slug: 'royaltext', emoji: '👻' },
     freecreate:        { slug: 'freecreate', emoji: '🎉' },
     galaxystyle:       { slug: 'galaxystyle', emoji: '🌠' },
     lighteffects:      { slug: 'lighteffects', emoji: '💥' }
@@ -1174,8 +1174,8 @@ case 'menu': {
 
     // ✅ Fast-changing reaction sequence while the menu is being built —
     // fires off all 4 reactions quickly one after another so the last
-    // one visible is 👑 by the time the menu message lands.
-    const menuReactEmojis = ['🔥', '✈️', '👑', '☠️'];
+    // one visible is 👻 by the time the menu message lands.
+    const menuReactEmojis = ['🔥', '✈️', '👻', '☠️'];
     for (const emoji of menuReactEmojis) {
         King.sendMessage(m.chat, { react: { text: emoji, key: m.key } }).catch(() => {});
         await sleep(250);
@@ -1193,25 +1193,25 @@ case 'menu': {
     const adStatus = global.antiDelete ? '✅ ON' : '❌ OFF';
 
     let menuText = `
-╭━━━〔 ⚜️ 👑 GhostShell MD 👑 ⚜️ 〕━━━╮
+╭━━〔 ⚜️  GhostShell MD ⚜️ 〕━━━╮
 ┃        『 𝗧𝗛𝗘 𝗟𝗘𝗚𝗘𝗡𝗗𝗔𝗥𝗬 𝗠𝗗 𝗕𝗢𝗧 』
 ┃      ⚡ Fast • Stable • Premium ⚡
-╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯
+╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯
 
 ${readMore}
 
-╔═════❖═════〔 🔥 ʙᴏᴛ ɪɴғᴏ ᴘᴀɴᴇʟ 🔥 〕═════❖═════╗
+╔══❖══〔 🔥 ʙᴏᴛ ɪɴғᴏ ᴘᴀɴᴇʟ 🔥 〕══❖═╗
 
-╭────────────〔 🤖 SYSTEM INFO 〕────────────╮
+╭──〔 🤖 SYSTEM INFO 〕────╮
 ┃ 🔑 Prefix    ➜ [ ${prefix} ]
-┃ 👑 Owner     ➜ ${m.pushName}
+┃ 👻 Owner     ➜ ${m.pushName}
 ┃ 🌐 Mode      ➜ ${King.public ? '🟢 PUBLIC' : '🔴 PRIVATE'}
 ┃ ⚡ Speed     ➜ ${latensi.toFixed(4)} ms
 ┃ ⏱️ Uptime    ➜ ${formatUptime(process.uptime())}
 ┃ 🛡️ AntiDel  ➜ ${adStatus}
-╰───────────────────────────────────────────╯
+╰────────────────────────────╯
 
-╔═════❖═════〔 🤖 ᴀɪ ᴄʜᴀᴛ 〕══❖═╗
+╔═══❖══〔 🤖 ᴀɪ ᴄʜᴀᴛ 〕══❖═╗
 ┃⬡ ${prefix}ai
 ┃⬡ ${prefix}gpt
 ┃⬡ ${prefix}gpt4
@@ -1223,16 +1223,16 @@ ${readMore}
 ┃⬡ ${prefix}openai
 ┃⬡ ${prefix}google
 ┃⬡ ${prefix}triviaai
-╚══════════════════════════════════════╝
+╚══════════════════════════════╝
 
-╔═════❖═════〔 🎨 ᴀɪ ɪᴍᴀɢᴇ 〕═════❖═════╗
+╔═══❖══〔 🎨 ᴀɪ ɪᴍᴀɢᴇ 〕══❖═╗
 ┃⬡ ${prefix}photoai
 ┃⬡ ${prefix}image
 ┃⬡ ${prefix}realistic
 ┃⬡ ${prefix}flux
-╚══════════════════════════════════════╝
+╚═══════════════════════════════╝
 
-╔═════❖═════〔 📥 ᴅᴏᴡɴʟᴏᴀᴅᴇʀ 〕═════❖═════╗
+╔══❖═〔 📥 ᴅᴏᴡɴʟᴏᴀᴅᴇʀ 〕══❖══╗
 ┃⬡ ${prefix}song
 ┃⬡ ${prefix}play
 ┃⬡ ${prefix}ytmp3
@@ -1248,17 +1248,17 @@ ${readMore}
 ┃⬡ ${prefix}mediafire
 ┃⬡ ${prefix}apk
 ┃⬡ ${prefix}video
-╚══════════════════════════════════════╝
+╚════════════════════════════════╝
 
-╔═════❖═════〔 🛡️ ᴀɴᴛɪ ꜱʏꜱᴛᴇᴍ 〕═════❖═════╗
+╔══❖═══〔 🛡️ ᴀɴᴛɪ ꜱʏꜱᴛᴇᴍ 〕══❖═╗
 ┃⬡ ${prefix}antidelete on/off
 ┃⬡ ${prefix}antilink
 ┃⬡ ${prefix}antibadword
 ┃⬡ ${prefix}antibot
 ┃⬡ ${prefix}groupwel on/off
-╚══════════════════════════════════════╝
+╚════════════════════════════════╝
 
-╔═════❖═════〔 👁️ ᴀɴᴛɪ ᴠɪᴇᴡᴏɴᴄᴇ 〕═════❖═════╗
+╔══❖══〔 👁️ ᴀɴᴛɪ ᴠɪᴇᴡᴏɴᴄᴇ 〕══❖══╗
 ┃⬡ ${prefix}vv
 ┃⬡ ${prefix}vv2
 ┃⬡ Invisible :
@@ -1267,9 +1267,9 @@ ${readMore}
 ┃⬡ Emoji :
 ┃   ❤️ ✦ 😶 ✦ 💯 ✦ 😞 ✦ 🥀 ✦ 🤯 ✦ ☠️
 ┃   🌝 ✦ 🥵 ✦ 💋 ✦ 👍 ✦ 🌚 ✦ 😩
-╚══════════════════════════════════════╝
+╚═══════════════════════╝
 
-╔═════❖═════〔 ⚙️ ᴀᴜᴛᴏᴍᴀᴛɪᴏɴ 〕═════❖═════╗
+╔══❖══〔 ⚙️ ᴀᴜᴛᴏᴍᴀᴛɪᴏɴ 〕════❖═╗
 ┃⬡ ${prefix}autotyping on/off ⌨️
 ┃⬡ ${prefix}autorecording on/off 🎙️
 ┃⬡ ${prefix}autoread on/off 👁️
@@ -1277,9 +1277,9 @@ ${readMore}
 ┃⬡ ${prefix}automix on/off 🔀
 ┃⬡ ${prefix}autoreply on/off 💬
 ┃⬡ ${prefix}autobio on/off 📝
-╚══════════════════════════════════════╝
+╚═════════════════════════════╝
 
-╔═════❖═════〔 💾 ꜱᴛᴀᴛᴜꜱ ꜱᴀᴠᴇʀ 〕═════❖═════╗
+╔══❖══〔 💾 ꜱᴛᴀᴛᴜꜱ ꜱᴀᴠᴇʀ 〕══❖══╗
 ┃⬡ ${prefix}save
 ┃⬡ ${prefix}savestatus
 ┃⬡ Invisible :
@@ -1288,9 +1288,9 @@ ${readMore}
 ┃⬡ Emoji :
 ┃   ❤️ ✦ 😶 ✦ 💯 ✦ 😞 ✦ 🥀 ✦ 🤯 ✦ ☠️
 ┃   🌝 ✦ 🥵 ✦ 💋 ✦ 👍 ✦ 🌚 ✦ 😩
-╚══════════════════════════════════════╝
+╚═══════════════════════════════╝
 
-╔═════❖═════〔 🎵 ᴀᴜᴅɪᴏ ꜰx 〕════❖═╗
+╔═❖════〔 🎵 ᴀᴜᴅɪᴏ ꜰx 〕══❖═╗
 ┃⬡ ${prefix}blown
 ┃⬡ ${prefix}earrape
 ┃⬡ ${prefix}slow
@@ -1301,9 +1301,9 @@ ${readMore}
 ┃⬡ ${prefix}fast
 ┃⬡ ${prefix}reverse
 ┃⬡ ${prefix}tts
-╚══════════════════════════════════════╝
+╚══════════════════════════╝
 
-╔═══❖═════〔 👥 ɢʀᴏᴜᴘ ᴛᴏᴏʟꜱ 〕═══❖══╗
+╔═❖══〔 👥 ɢʀᴏᴜᴘ ᴛᴏᴏʟꜱ 〕═══❖═╗
 ┃⬡ ${prefix}add
 ┃⬡ ${prefix}kick
 ┃⬡ ${prefix}promote
@@ -1314,9 +1314,9 @@ ${readMore}
 ┃⬡ ${prefix}kickall
 ┃⬡ ${prefix}grouplink
 ┃⬡ ${prefix}creategroup
-╚══════════════════════════════════════╝
+╚════════════════════════════╝
 
-╔═════❖═════〔 🔧 ᴜᴛɪʟɪᴛʏ 〕══❖══╗
+╔══❖═══〔 🔧 ᴜᴛɪʟɪᴛʏ 〕══❖══╗
 ┃⬡ ${prefix}weather
 ┃⬡ ${prefix}currency
 ┃⬡ ${prefix}calculate
@@ -1332,18 +1332,18 @@ ${readMore}
 ┃⬡ ${prefix}horoscope
 ┃⬡ ${prefix}ss
 ┃⬡ ${prefix}jid
-╚══════════════════════════════════════╝
+╚════════════════════════════╝
 
-╔═════❖═════〔 🕵️ ꜱᴛᴀʟᴋ 〕═════❖═════╗
+╔══❖═〔 🕵️ ꜱᴛᴀʟᴋ 〕═══❖═══╗
 ┃⬡ ${prefix}ghstalk
 ┃⬡ ${prefix}igstalk
 ┃⬡ ${prefix}ttstalk
 ┃⬡ ${prefix}mlstalk
 ┃⬡ ${prefix}npmstalk
 ┃⬡ ${prefix}ffstalk
-╚══════════════════════════════════════╝
+╚════════════════════════════╝
 
-╔═════❖═════〔 🎮 ɢᴀᴍᴇꜱ 〕═════❖═════╗
+╔══❖══〔 🎮 ɢᴀᴍᴇꜱ 〕═══❖══╗
 ┃⬡ ${prefix}tictactoe
 ┃⬡ ${prefix}hangman
 ┃⬡ ${prefix}dice
@@ -1353,9 +1353,9 @@ ${readMore}
 ┃⬡ ${prefix}rps
 ┃⬡ ${prefix}guess
 ┃⬡ ${prefix}wordchain
-╚══════════════════════════════════════╝
+╚════════════════════════════╝
 
-╔═════❖═════〔 🎭 ɢꜰx & ᴇᴅɪᴛ 〕══❖══╗
+╔══❖═══〔 🎭 ɢꜰx & ᴇᴅɪᴛ 〕══❖═╗
 ┃⬡ ${prefix}gfx
 ┃⬡ ${prefix}gfx2
 ┃⬡ ${prefix}gfx3
@@ -1366,9 +1366,9 @@ ${readMore}
 ┃⬡ ${prefix}luxurygold
 ┃⬡ ${prefix}galaxystyle
 ┃⬡ ${prefix}remini
-╚══════════════════════════════════════╝
+╚═══════════════════════════════╝
 
-╔═════❖═════〔 😂 ꜰᴜɴ 〕═════❖═════╗
+╔═══❖═〔 😂 ꜰᴜɴ 〕═══❖═══╗
 ┃⬡ ${prefix}joke
 ┃⬡ ${prefix}meme
 ┃⬡ ${prefix}fact
@@ -1379,9 +1379,9 @@ ${readMore}
 ┃⬡ ${prefix}funfact
 ┃⬡ ${prefix}roast
 ┃⬡ ${prefix}pickup
-╚══════════════════════════════════════╝
+╚════════════════════════════╝
 
-╔═════❖═════〔 👑 ᴏᴡɴᴇʀ ᴄᴏᴍᴍᴀɴᴅꜱ 〕══❖══╗
+╔══❖═〔 👻 ᴏᴡɴᴇʀ ᴄᴏᴍᴍᴀɴᴅꜱ 〕══❖══╗
 ┃⬡ ${prefix}setdp
 ┃⬡ ${prefix}follow
 ┃⬡ ${prefix}public
@@ -1390,25 +1390,25 @@ ${readMore}
 ┃⬡ ${prefix}ban
 ┃⬡ ${prefix}unban
 ┃⬡ ${prefix}broadcast
-╚══════════════════════════════════════╝
+╚═══════════════════════════════╝
 
-╔═════❖═════〔 📢 ᴄʜᴀɴɴᴇʟ ʀᴇᴀᴄᴛ 〕═❖═══╗
+╔═══❖══〔 📢 ᴄʜᴀɴɴᴇʟ ʀᴇᴀᴄᴛ 〕═❖╗
 ┃⬡ ${prefix}chreact <link>
 ┃⬡ ${prefix}chreact <link> ❤️,👍
-╚══════════════════════════════════════╝
+╚═════════════════════════╝
 
-╔═════❖═════〔 📖 ʙᴋ-ʜᴇʟᴘ ɢᴜɪᴅᴇ 〕═════❖═════╗
+╔═❖═〔 📖 ʙᴋ-ʜᴇʟᴘ ɢᴜɪᴅᴇ 〕══❖═╗
 ┃⬡ ${prefix}bk-help
 ┃⬡ Every command with detailed information!
-╚══════════════════════════════════════╝
+╚═════════════════════════╝
 
-╔══════════════════════════════════════╗
-║            👑 ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ 👑           ║
-╠══════════════════════════════════════╣
+╔════════════════════════════╗
+║            👻 ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ 👻 ║
+╠════════════════════════════╣
 ║ 👨‍💻 Dev    ➜ ❦ ᴍʀ ᴅᴀʀᴋ<\\>ʜᴀᴄᴋᴇʀ 🫟  ║
-║ 👑 Owner  ➜ ${m.pushName}            ║
+║ 👻 Owner  ➜ ${m.pushName}            ║
 ║ 💎 Stay Legendary • Fast • Premium   ║
-╚══════════════════════════════════════•`;
+╚════════════════════════════•`;
 
     try {
         await King.sendMessage(m.chat, {
@@ -1996,7 +1996,7 @@ case "botstats": {
 ➤ *Offline*         :  ${totalUsers - liveCount}
 
 ╔═❒ ⏤͟͟͞͞★
-   👑 *POWERED BY GhostShell*
+   👻 *POWERED BY GhostShell*
 ╚═❒ ⏤͟͟͞͞★`;
 
     m.reply(statsMsg);
@@ -2445,7 +2445,7 @@ case 'owner': {
     await King.sendMessage(
         m.chat,
         { 
-            text: `👑 *Contact The Owner*
+            text: `👻 *Contact The Owner*
 
 WhatsApp: +2349014764711
 
@@ -4341,7 +4341,7 @@ case 'dp': {
     const dispNum = targetJid.split('@')[0];
     await King.sendMessage(m.chat, {
         image: { url: ppUrl },
-        caption: `📸 *Profile Picture*\n📱 Number: +${dispNum}\n\n> 👑 *GhostShell*`
+        caption: `📸 *Profile Picture*\n📱 Number: +${dispNum}\n\n> 👻 *GhostShell*`
     }, { quoted: m });
     await m.react('✅');
 }
@@ -5073,7 +5073,7 @@ break;
     setTimeout(async () => {
         try {
             await King.groupSettingUpdate(m.chat, 'announcement');
-            reply(`✅ *ᴛɪᴍᴇ ᴇʟᴀᴘsᴇᴅ *\nɢʀᴏᴜᴘ ᴄʟᴏsᴇᴅ\n👑 ᴏɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴs ᴄᴀɴ sᴇɴᴅ ᴍᴇssᴀɢᴇs`);
+            reply(`✅ *ᴛɪᴍᴇ ᴇʟᴀᴘsᴇᴅ *\nɢʀᴏᴜᴘ ᴄʟᴏsᴇᴅ\n👻 ᴏɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴs ᴄᴀɴ sᴇɴᴅ ᴍᴇssᴀɢᴇs`);
         } catch (e) {
             reply('❌ Failed: ' + e.message);
         }
@@ -7134,7 +7134,7 @@ case 'setfulldp': {
 
     await King.updateProfilePicture(botNumber, resized);
     await m.react('✅');
-    reply('✅ *Bot DP updated!* Full image set without cropping.\n> 👑 *GhostShell*');
+    reply('✅ *Bot DP updated!* Full image set without cropping.\n> 👻 *GhostShell*');
   } catch(e) {
     await m.react('❌');
     reply(`❌ Failed to update DP: ${e.message}`);
@@ -8591,7 +8591,7 @@ ${readMore}
 
 ╚══════════════════════════════════════╝
 
-╔═════❖═════〔 👑 ᴏᴡɴᴇʀ ᴄᴏᴍᴍᴀɴᴅꜱ 〕═════❖═════╗
+╔═════❖═════〔 👻 ᴏᴡɴᴇʀ ᴄᴏᴍᴍᴀɴᴅꜱ 〕═════❖═════╗
 
 ┃⬡ *${prefix}setdp*
 ┃➜ Bot ka Original WhatsApp
@@ -8664,10 +8664,10 @@ ${readMore}
 ╚══════════════════════════════════════╝
 
 ╔══════════════════════════════════════╗
-║            👑 ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ 👑           ║
+║            👻 ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ 👻           ║
 ╠══════════════════════════════════════╣
 ║ 👨‍💻 Developer ➜ ɢʜᴏꜱᴛꜱʜᴇʟʟ              ║
-║ 👑 Owner     ➜ ${m.pushName}         ║
+║ 👻 Owner     ➜ ${m.pushName}         ║
 ║ 💎 Powered By GhostShell               ║
 ║ ⚡ Fast • Stable • Premium           ║
 ║ 🛡️ Thanks For Using GhostShell MD      ║
@@ -8768,7 +8768,7 @@ ${readMore}
 ❌ Failed: ${failed}
 👥 Total Sessions Used: ${pairedUsers.length}
 
-> 👑 *GhostShell*`
+> 👻 *GhostShell*`
     }, { quoted: m });
 }
 break;
@@ -10095,7 +10095,7 @@ if (!usedWithPrefix(m, command, prefix)) return;
 🔗 Url Profile : ${aj.profile_pic}
 🖇️ Url Github : ${aj.url}
 🔁 Type : ${aj.type}
-👑 Admin : ${aj.admin}
+👻 Admin : ${aj.admin}
 💻 Company : ${aj.company}
 🎐 Blog : ${aj.blog}
 🌏 Location : ${aj.location}
@@ -10558,7 +10558,7 @@ case 'autochreact': {
 ✅ Ab jab bhi is channel pe naya post aayega, *automatically 1000 reacts* ho jayenge!
 
 📌 Remove karne ke liye: ${prefix}removechreactions
-> 👑 *GhostShell*`);
+> 👻 *GhostShell*`);
 }
 break;
 
@@ -10577,7 +10577,7 @@ case 'delchreact': {
     if (!autoRx2[delJid]) return reply('❌ Yeh channel registered nahi hai!');
     delete autoRx2[delJid];
     fs.writeFileSync('./nexstore/autoReactions.json', JSON.stringify(autoRx2, null, 2));
-    reply(`✅ *Auto-react removed!*\n\nChannel: ${delJid}\n\nAb is channel pe auto-react nahi hoga.\n> 👑 *GhostShell*`);
+    reply(`✅ *Auto-react removed!*\n\nChannel: ${delJid}\n\nAb is channel pe auto-react nahi hoga.\n> 👻 *GhostShell*`);
 }
 break;
 
@@ -10594,9 +10594,9 @@ case 'autolike': {
     autoSett[alNum].autolike = (alAction === 'on');
     fs.writeFileSync('./allfunc/autoSettings.json', JSON.stringify(autoSett, null, 2));
     if (alAction === 'on') {
-        reply(`✅ *Auto Like ON!*\n\nAb har incoming DM message pe automatically ❤️ react hoga!\n> 👑 *GhostShell*`);
+        reply(`✅ *Auto Like ON!*\n\nAb har incoming DM message pe automatically ❤️ react hoga!\n> 👻 *GhostShell*`);
     } else {
-        reply(`❌ *Auto Like OFF*\n\nAuto ❤️ react band ho gaya.\n> 👑 *GhostShell*`);
+        reply(`❌ *Auto Like OFF*\n\nAuto ❤️ react band ho gaya.\n> 👻 *GhostShell*`);
     }
 }
 break;
@@ -10617,9 +10617,9 @@ case 'autoblueread': {
     // Also update the global flag used by the existing autoread system
     global.autoreadStatus = (asAction === 'on');
     if (asAction === 'on') {
-        reply(`✅ *Auto Seen ON!*\n\nAb saare messages automatically *seen* (blue tick) ho jayenge!\n> 👑 *GhostShell*`);
+        reply(`✅ *Auto Seen ON!*\n\nAb saare messages automatically *seen* (blue tick) ho jayenge!\n> 👻 *GhostShell*`);
     } else {
-        reply(`❌ *Auto Seen OFF*\n\nAuto blue tick band ho gaya.\n> 👑 *GhostShell*`);
+        reply(`❌ *Auto Seen OFF*\n\nAuto blue tick band ho gaya.\n> 👻 *GhostShell*`);
     }
 }
 break;
@@ -10632,7 +10632,7 @@ case 'giveprem': {
     if (!isCreator) return reply('❌ Sirf Owner yeh command use kar sakta hai!');
 
     const premParts = text.trim().split(/\s+/);
-    if (premParts.length < 2) return reply(`📌 *Usage:* ${prefix}addprem <number> <duration>\n\n*Duration examples:*\n• 1d = 1 din\n• 7d = 1 hafte\n• 14d = 2 hafte\n• 30d = 1 mahina\n• 150d = 5 mahine\n• 1w = 1 hafte\n• 1m = 1 mahina\n\n*Misal:* ${prefix}addprem 923001234567 7d\n\n> 👑 *GhostShell*`);
+    if (premParts.length < 2) return reply(`📌 *Usage:* ${prefix}addprem <number> <duration>\n\n*Duration examples:*\n• 1d = 1 din\n• 7d = 1 hafte\n• 14d = 2 hafte\n• 30d = 1 mahina\n• 150d = 5 mahine\n• 1w = 1 hafte\n• 1m = 1 mahina\n\n*Misal:* ${prefix}addprem 923001234567 7d\n\n> 👻 *GhostShell*`);
 
     const premNum = premParts[0].replace(/[^0-9]/g, '');
     const premDurStr = premParts[1].toLowerCase();
@@ -10662,12 +10662,12 @@ case 'giveprem': {
 📅 *Added:* ${premAddedDate}
 ⌛ *Expires:* ${premDisplayDate}
 
-> 👑 *GhostShell*`);
+> 👻 *GhostShell*`);
 
     // Notify the premium user on WhatsApp
     try {
         await King.sendMessage(premNum + '@s.whatsapp.net', {
-            text: `🎉 *Congratulations!*\n\nAapko *GhostShell Premium* mil gaya! 💎\n\n⏰ *Duration:* ${premDays} din\n📅 *Added On:* ${premAddedDate}\n⌛ *Expires:* ${premDisplayDate}\n\nAb aap premium features use kar sakte hain!\nType *.menu* to explore.\n\n> 👑 *GhostShell*`
+            text: `🎉 *Congratulations!*\n\nAapko *GhostShell Premium* mil gaya! 💎\n\n⏰ *Duration:* ${premDays} din\n📅 *Added On:* ${premAddedDate}\n⌛ *Expires:* ${premDisplayDate}\n\nAb aap premium features use kar sakte hain!\nType *.menu* to explore.\n\n> 👻 *GhostShell*`
         });
     } catch(_) {}
 }
@@ -10686,7 +10686,7 @@ case 'unprem': {
     if (!premData2[delPremNum]) return reply(`❌ +${delPremNum} premium list mein nahi hai!`);
     delete premData2[delPremNum];
     fs.writeFileSync('./allfunc/premiumData.json', JSON.stringify(premData2, null, 2));
-    reply(`✅ *Premium removed!*\n\n📱 +${delPremNum} ka premium remove ho gaya.\n\n> 👑 *GhostShell*`);
+    reply(`✅ *Premium removed!*\n\n📱 +${delPremNum} ka premium remove ho gaya.\n\n> 👻 *GhostShell*`);
 }
 break;
 
@@ -10699,7 +10699,7 @@ case 'premiumlist': {
     let premData3 = {};
     try { premData3 = JSON.parse(fs.readFileSync('./allfunc/premiumData.json', 'utf-8')); } catch(_) {}
     const entries = Object.entries(premData3);
-    if (!entries.length) return reply('💎 Abhi koi premium user nahi hai.\n\n> 👑 *GhostShell*');
+    if (!entries.length) return reply('💎 Abhi koi premium user nahi hai.\n\n> 👻 *GhostShell*');
     const now = new Date();
     const activeList = entries.filter(([,v]) => new Date(v.expires) > now);
     const expiredList = entries.filter(([,v]) => new Date(v.expires) <= now);
@@ -10715,7 +10715,7 @@ case 'premiumlist': {
         listMsg += `\n❌ *Expired (${expiredList.length}):*\n`;
         expiredList.forEach(([num], i) => { listMsg += `${i+1}. +${num}\n`; });
     }
-    listMsg += `\n> 👑 *GhostShell*`;
+    listMsg += `\n> 👻 *GhostShell*`;
     reply(listMsg);
 }
 break;
@@ -10730,11 +10730,11 @@ case 'premstatus': {
     const myNum = m.sender.replace(/[^0-9]/g, '');
     const myEntry = premData4[myNum];
     if (!myEntry || new Date(myEntry.expires) <= new Date()) {
-        return reply(`❌ *Aapke paas Premium nahi hai!*\n\n┌─── 💰 *PREMIUM PRICES* ───┐\n│ ⏰ 1 Week   → *Rs 300*\n│ ⏰ 2 Weeks  → *Rs 500*\n│ ⏰ 1 Month  → *Rs 700*\n│ ⏰ 5 Months → *Rs 2500*\n└────────────────────────────┘\n\n📲 wa.me/${_ownerNumPrem}\n\n> 👑 *GhostShell*`);
+        return reply(`❌ *Aapke paas Premium nahi hai!*\n\n┌─── 💰 *PREMIUM PRICES* ───┐\n│ ⏰ 1 Week   → *Rs 300*\n│ ⏰ 2 Weeks  → *Rs 500*\n│ ⏰ 1 Month  → *Rs 700*\n│ ⏰ 5 Months → *Rs 2500*\n└────────────────────────────┘\n\n📲 wa.me/${_ownerNumPrem}\n\n> 👻 *GhostShell*`);
     }
     const expDate = new Date(myEntry.expires).toLocaleDateString('en-GB', { day:'2-digit', month:'short', year:'numeric' });
     const daysLeft = Math.ceil((new Date(myEntry.expires) - new Date()) / (1000 * 60 * 60 * 24));
-    reply(`╔══════════════════════════╗\n║  💎 *YOUR PREMIUM* 💎  ║\n╚══════════════════════════╝\n\n✅ *Status:* Active\n📅 *Added:* ${myEntry.addedAt}\n⌛ *Expires:* ${expDate}\n⏰ *Days Left:* ${daysLeft} din\n\n> 👑 *GhostShell*`);
+    reply(`╔══════════════════════════╗\n║  💎 *YOUR PREMIUM* 💎  ║\n╚══════════════════════════╝\n\n✅ *Status:* Active\n📅 *Added:* ${myEntry.addedAt}\n⌛ *Expires:* ${expDate}\n⏰ *Days Left:* ${daysLeft} din\n\n> 👻 *GhostShell*`);
 }
 break;
 

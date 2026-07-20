@@ -379,7 +379,7 @@ const buildGateMessage = (firstName, clicked) => {
 
   const caption =
 `┏━━━━━━━━━━━━━━━━━━━┓
-   👑 *GhostShellMD V1* 👑
+   👻 *GhostShellMD V1* 👻
 ┗━━━━━━━━━━━━━━━━━━━┛
 
 ✨ *Hello, ${firstName}!* ✨
@@ -446,7 +446,7 @@ const sendJoinRequirement = async (chatId, userId, firstName) => {
 // mil jata hai aur har category alag rang se pehchani jaati hai.
 const buildMainMenuCaption = (firstName, userId, planLabel) => `
 ┏━━━━━━━━━━━━━━━━━━━┓
-   👑 *GhostShell MD V1* 👑
+   👻 *GhostShell MD V1* 👻
 ┗━━━━━━━━━━━━━━━━━━━┛
 
 ✦ *Welcome To GhostShell MD* ✦
@@ -479,7 +479,7 @@ const sendMainMenu = async (chatId, firstName, userId, editMsg) => {
 
   let planLabel = '🆓 Free User';
   if (adminIDs.includes(idStr)) {
-    planLabel = '👑 Owner';
+    planLabel = '👻 Owner';
   } else if (await isPremiumActive(idStr)) {
     const info = await getPremiumInfo(idStr);
     planLabel = `💎 Premium (till ${formatDate(info.expiresAt)})`;
@@ -549,7 +549,7 @@ const buildMiscMenuCaption = async (role) => {
 
   if (role === 'owner') {
     body += `
-◈ *Owner Setting* 👑
+◈ *Owner Setting* 👻
 🟢 /freemode — anyone can pair
 🔒 /paidmode — only premium/reseller can pair
 _(current: ${botMode === 'paid' ? '🔒 Paid Mode' : '🟢 Free Mode'})_
@@ -570,7 +570,7 @@ _(current: ${botMode === 'paid' ? '🔒 Paid Mode' : '🟢 Free Mode'})_
 
   if (role === 'owner') {
     body += `
-◈ *User Management* 👑
+◈ *User Management* 👻
 📋 /listusers — all bot users
 🚫 /deluser <id> — block a user
 ✅ /unblockuser <id> — unblock a user
@@ -678,7 +678,7 @@ bot.onText(/\/(?:repair?R|pair) (.+)/i, requireMembership(async (msg, match) => 
       return bot.sendMessage(chatId, '🚫 You are not authorized to use this command. Contact the owner to get premium access.', {
         reply_markup: {
           inline_keyboard: [
-            [{ text: '👑 Owner', url: OWNER_TG_LINK }],
+            [{ text: '👻 Owner', url: OWNER_TG_LINK }],
           ]
         }
       });
@@ -768,7 +768,7 @@ To connect again:
 2️⃣ Then /pair ${cleanNum} again
 
 ────────────────────────
-👑 <b>BK-BR4ND</b>`,
+👻 <b>GhostShell</b>`,
         {
           parse_mode: 'HTML',
           reply_markup: {
@@ -977,7 +977,7 @@ bot.onText(/\/(?:deletepair|delpair) (.+)/i, requireMembership(async (msg, match
 To reconnect: /pair ${input}
 
 ────────────────────────
-👑 <b>BK-BR4ND</b>`,
+👻 <b>GhostShell</b>`,
         {
           parse_mode: 'HTML',
           reply_markup: {
@@ -1293,7 +1293,7 @@ bot.onText(/\/listusers$/i, async (msg) => {
   if (ids.length === 0) return bot.sendMessage(chatId, 'ℹ️ No users tracked yet.');
 
   const roleTag = async (id) => {
-    if (adminIDs.includes(id)) return '👑 Owner';
+    if (adminIDs.includes(id)) return '👻 Owner';
     if (await PS.isResellerActive(id)) return '🛡️ Reseller';
     if (await PS.isPremiumActive(id)) return '💎 Premium';
     if (blockedIDs.has(id)) return '🚫 Blocked';

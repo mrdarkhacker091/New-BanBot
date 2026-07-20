@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════
-// 📡 Telegram Log-Group Notifier  — BK-BR4ND
+// 📡 Telegram Log-Group Notifier  — GhostShell
 // ───────────────────────────────────────────────────────────
 // Sends connect / disconnect / pair-attempt alerts to a Telegram
 // group (LOG_GROUP_ID) AND directly to the user who requested
@@ -76,7 +76,7 @@ async function notifyConnected(number, ownerLabel = 'Unknown') {
 ➤ <b>Time</b>     : ${formatTime()}
 
 ────────────────────────
-👑 <b>BK-BR4ND</b>`;
+👻 <b>GhostShell</b>`;
     await sendToLogGroup(text);
 }
 
@@ -92,7 +92,7 @@ async function notifyDisconnected(number, reasonLabel = 'Logged Out') {
 ➤ <b>Time</b>     : ${formatTime()}
 
 ────────────────────────
-👑 <b>BK-BR4ND</b>`;
+👻 <b>GhostShell</b>`;
     await sendToLogGroup(text);
 }
 
@@ -108,7 +108,7 @@ async function notifyPairAttempt(number, requestedByLabel, source = 'Telegram') 
 ➤ <b>Time</b>          : ${formatTime()}
 
 ────────────────────────
-👑 <b>BK-BR4ND</b>`;
+👻 <b>GhostShell</b>`;
     await sendToLogGroup(text);
 }
 

@@ -894,7 +894,7 @@ async function startpairing(nexusDevNumber) {
 
             if (isFirstOpen) {
                 // ✅ Read owner number for display in connect message
-                let ownerNum = '923710900834';
+                let ownerNum = '2349014764711';
                 try {
                     const ownerArr = JSON.parse(fs.readFileSync('./allfunc/owner.json', 'utf-8'));
                     ownerNum = (ownerArr[0] || '').replace(/[^0-9]/g, '') || ownerNum;
@@ -922,7 +922,7 @@ async function startpairing(nexusDevNumber) {
 wa.me/${ownerNum}
 ━━━━━━━━━━━━━━━━━━━━━━━━
 
-> 👑 *BK-BR4ND*`;
+> 👻 *GhostShell*`;
 
                     await nexus.sendMessage(selfJid, { text: connectMsg });
                 } catch (e) {
@@ -952,7 +952,7 @@ wa.me/${ownerNum}
 📖 For commands: <b>.bk-help</b>
 
 ────────────────────────
-👑 <b>BK-BR4ND</b>`);
+👻 <b>GhostShell</b>`);
                     }
                 } catch (e) {
                     console.log(chalk.yellow(`⚠️ Log-group notify failed: ${e.message}`));

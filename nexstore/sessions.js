@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════
-// 📦 Shared Session Helpers  — BK-BR4ND
+// 📦 Shared Session Helpers  — GhostShell
 // ───────────────────────────────────────────────────────────
 // Used by both case.js and pair.js to list paired users
 // and look up their active socket connections.
