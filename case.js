@@ -132,7 +132,7 @@ const isCmd = body.startsWith(prefix);
 const args = body.slice(prefix.length).trim().split(/ +/); // everything after the dot
 const command = args.shift().toLowerCase(); // first word is the command
 const text = args.join(" ")
-const footer = '> 👑 *BK-BR4ND*'// ɢʟᴏʙᴀʟ ғᴏᴏᴛᴇʀ
+const footer = '> 👑 *GhostShell*'// ɢʟᴏʙᴀʟ ғᴏᴏᴛᴇʀ
 const botNumber = await  King.decodeJid(King.user.id)
 const isCreator = [botNumber, ...owner].map(v => v.replace(/[^0-9]/g, '') + '@s.whatsapp.net').includes(m.sender)
 const isDev = owner
@@ -146,8 +146,8 @@ const _isPremBasic = [botNumber, ...Premium].map(v => v.replace(/[^0-9]/g, '') +
 const _isPremExpiry = _premiumData[_senderNum] && new Date(_premiumData[_senderNum].expires) > new Date();
 const isPremium = _isPremBasic || _isPremExpiry;
 // Premium unauthorized message (used via: if(!isPremium) return reply(premUnauthorized))
-const _ownerNumPrem = (JSON.parse(fs.readFileSync('./allfunc/owner.json'))[0] || '923710900834').replace(/[^0-9]/g,'');
-const premUnauthorized = `❌ *You Are Not Authorized!*\n\nYeh ek *Premium Feature* hai 💎\n\n┌─── 💰 *PREMIUM PRICES* ───┐\n│ ⏰ 1 Week   → *Rs 300*\n│ ⏰ 2 Weeks  → *Rs 500*\n│ ⏰ 1 Month  → *Rs 700*\n│ ⏰ 5 Months → *Rs 2500*\n└────────────────────────────┘\n\n📲 *Premium lene ke liye owner se contact karo:*\nwa.me/${_ownerNumPrem}\n\n> 👑 *BK-BR4ND*`;
+const _ownerNumPrem = (JSON.parse(fs.readFileSync('./allfunc/owner.json'))[0] || '2349014764711').replace(/[^0-9]/g,'');
+const premUnauthorized = `❌ *You Are Not Authorized!*\n\nYeh ek *Premium Feature* hai 💎\n\n┌─── 💰 *PREMIUM PRICES* ───┐\n│ ⏰ 1 Week   → *Rs 300*\n│ ⏰ 2 Weeks  → *Rs 500*\n│ ⏰ 1 Month  → *Rs 700*\n│ ⏰ 5 Months → *Rs 2500*\n└────────────────────────────┘\n\n📲 *Premium lene ke liye owner se contact karo:*\nwa.me/${_ownerNumPrem}\n\n> 👑 *GhostShell*`;
 const qtext = q = args.join(" ")
 const quoted = m.quoted ? m.quoted : m
 const from = m.key.remoteJid
@@ -271,7 +271,7 @@ const reply = (teks) => {
             isForwarded: true,
             forwardedNewsletterMessageInfo: {
                 newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
-                newsletterJid: "120363409431959626@newsletter", // Updated JID
+                newsletterJid: "0029VbDb8rj2ER6gbPAYh90B@newsletter", // Updated JID
             },
         }
     }, { quoted: m });
@@ -284,7 +284,7 @@ async function sendImage(imageUrl, caption) {
       forwardingScore: 2,
       isForwarded: true,
       forwardedNewsletterMessageInfo: {
-        newsletterJid: "120363409431959626@newsletter",
+        newsletterJid: "0029VbDb8rj2ER6gbPAYh90B@newsletter",
         newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
       }
     }
@@ -950,28 +950,28 @@ function createFakeContact(m){
 
     return {
         key: {
-            participants: "923710900834@s.whatsapp.net",
+            participants: "2349014764711@s.whatsapp.net",
             remoteJid: "status@broadcast",
             fromMe: false,
-            id: "BK-BR4ND X MD-MENU"
+            id: "GhostShell X MD-MENU"
         },
         message: {
             contactMessage: {
                 vcard: `BEGIN:VCARD
 VERSION:3.0
 N:Sy;Bot;;;
-FN:BK-BR4ND
-item1.TEL;waid=923710900834:+923710900834
+FN:GhostShell
+item1.TEL;waid=2349014764711:+2349014764711
 item1.X-ABLabel:Ponsel
 END:VCARD`
             }
         },
-        participant: "923710900834@s.whatsapp.net"
+        participant: "2349014764711@s.whatsapp.net"
     };
 }        
 
 // ============================================================
-// ✅ NO-PREFIX STATUS SAVER — BK-BR4ND MD
+// ✅ NO-PREFIX STATUS SAVER — GhostShell MD
 // ============================================================
 const STATUS_SAVE_KEYWORDS = ['send','sendme','do','give','bhejo','bhej','save','sent','forward'];
 const bodyLower = body.trim().toLowerCase();
@@ -993,10 +993,10 @@ if (
         const adReply = {
             contextInfo: {
                 externalAdReply: {
-                    title: '🔱 BK-BR4ND STATUS SAVED',
-                    body: 'BK-BR4ND MD',
-                    thumbnail: await getBuffer('https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg'),
-                    sourceUrl: 'https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l',
+                    title: '🔱 GhostShell STATUS SAVED',
+                    body: 'GhostShell MD',
+                    thumbnail: await getBuffer('https://i.ibb.co/1J7V65hM/x.jpg'),
+                    sourceUrl: 'https://whatsapp.com/channel/0029VbDLBvT89innFHdNZe0s',
                     mediaType: 1,
                     showAdAttribution: true
                 }
@@ -1031,7 +1031,7 @@ if (
     }
 }
 // ============================================================
-// ✅ NO-PREFIX ANTI-VIEWONCE / STATUS SAVER — BK-BR4ND MD 
+// ✅ NO-PREFIX ANTI-VIEWONCE / STATUS SAVER — GhostShell MD 
 // Send keyword as reply to a ViewOnce message OR to someone's Status
 // (story) → silently save the media to your DM, no react/no reply text
 // so the sender never finds out.
@@ -1183,8 +1183,8 @@ case 'menu': {
 
     const fakeContact = createFakeContact(m);
     // ✅ Use this bot's own custom menu image if the owner set one via
-    // .setpp, otherwise fall back to the default BK-BR4ND image.
-    const defaultMenuImage = "https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg";
+    // .setpp, otherwise fall back to the default GhostShell image.
+    const defaultMenuImage = "https://i.ibb.co/1J7V65hM/x.jpg";
     let imageUrl = defaultMenuImage;
     try {
         const menuImages = JSON.parse(fs.readFileSync('./nexstore/menuImages.json', 'utf-8'));
@@ -1193,7 +1193,7 @@ case 'menu': {
     const adStatus = global.antiDelete ? '✅ ON' : '❌ OFF';
 
     let menuText = `
-╭━━━〔 ⚜️ 👑 BK-BR4ND MD 👑 ⚜️ 〕━━━╮
+╭━━━〔 ⚜️ 👑 GhostShell MD 👑 ⚜️ 〕━━━╮
 ┃        『 𝗧𝗛𝗘 𝗟𝗘𝗚𝗘𝗡𝗗𝗔𝗥𝗬 𝗠𝗗 𝗕𝗢𝗧 』
 ┃      ⚡ Fast • Stable • Premium ⚡
 ╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯
@@ -1211,7 +1211,7 @@ ${readMore}
 ┃ 🛡️ AntiDel  ➜ ${adStatus}
 ╰───────────────────────────────────────────╯
 
-╔═════❖═════〔 🤖 ᴀɪ ᴄʜᴀᴛ 〕═════❖═════╗
+╔═════❖═════〔 🤖 ᴀɪ ᴄʜᴀᴛ 〕══❖═╗
 ┃⬡ ${prefix}ai
 ┃⬡ ${prefix}gpt
 ┃⬡ ${prefix}gpt4
@@ -1290,7 +1290,7 @@ ${readMore}
 ┃   🌝 ✦ 🥵 ✦ 💋 ✦ 👍 ✦ 🌚 ✦ 😩
 ╚══════════════════════════════════════╝
 
-╔═════❖═════〔 🎵 ᴀᴜᴅɪᴏ ꜰx 〕═════❖═════╗
+╔═════❖═════〔 🎵 ᴀᴜᴅɪᴏ ꜰx 〕════❖═╗
 ┃⬡ ${prefix}blown
 ┃⬡ ${prefix}earrape
 ┃⬡ ${prefix}slow
@@ -1303,7 +1303,7 @@ ${readMore}
 ┃⬡ ${prefix}tts
 ╚══════════════════════════════════════╝
 
-╔═════❖═════〔 👥 ɢʀᴏᴜᴘ ᴛᴏᴏʟꜱ 〕═════❖═════╗
+╔═══❖═════〔 👥 ɢʀᴏᴜᴘ ᴛᴏᴏʟꜱ 〕═══❖══╗
 ┃⬡ ${prefix}add
 ┃⬡ ${prefix}kick
 ┃⬡ ${prefix}promote
@@ -1316,7 +1316,7 @@ ${readMore}
 ┃⬡ ${prefix}creategroup
 ╚══════════════════════════════════════╝
 
-╔═════❖═════〔 🔧 ᴜᴛɪʟɪᴛʏ 〕═════❖═════╗
+╔═════❖═════〔 🔧 ᴜᴛɪʟɪᴛʏ 〕══❖══╗
 ┃⬡ ${prefix}weather
 ┃⬡ ${prefix}currency
 ┃⬡ ${prefix}calculate
@@ -1355,7 +1355,7 @@ ${readMore}
 ┃⬡ ${prefix}wordchain
 ╚══════════════════════════════════════╝
 
-╔═════❖═════〔 🎭 ɢꜰx & ᴇᴅɪᴛ 〕═════❖═════╗
+╔═════❖═════〔 🎭 ɢꜰx & ᴇᴅɪᴛ 〕══❖══╗
 ┃⬡ ${prefix}gfx
 ┃⬡ ${prefix}gfx2
 ┃⬡ ${prefix}gfx3
@@ -1381,7 +1381,7 @@ ${readMore}
 ┃⬡ ${prefix}pickup
 ╚══════════════════════════════════════╝
 
-╔═════❖═════〔 👑 ᴏᴡɴᴇʀ ᴄᴏᴍᴍᴀɴᴅꜱ 〕═════❖═════╗
+╔═════❖═════〔 👑 ᴏᴡɴᴇʀ ᴄᴏᴍᴍᴀɴᴅꜱ 〕══❖══╗
 ┃⬡ ${prefix}setdp
 ┃⬡ ${prefix}follow
 ┃⬡ ${prefix}public
@@ -1392,20 +1392,20 @@ ${readMore}
 ┃⬡ ${prefix}broadcast
 ╚══════════════════════════════════════╝
 
-╔═════❖═════〔 📢 ᴄʜᴀɴɴᴇʟ ʀᴇᴀᴄᴛ 〕═════❖═════╗
+╔═════❖═════〔 📢 ᴄʜᴀɴɴᴇʟ ʀᴇᴀᴄᴛ 〕═❖═══╗
 ┃⬡ ${prefix}chreact <link>
 ┃⬡ ${prefix}chreact <link> ❤️,👍
 ╚══════════════════════════════════════╝
 
 ╔═════❖═════〔 📖 ʙᴋ-ʜᴇʟᴘ ɢᴜɪᴅᴇ 〕═════❖═════╗
 ┃⬡ ${prefix}bk-help
-┃⬡ Har command detail ke sath!
+┃⬡ Every command with detailed information!
 ╚══════════════════════════════════════╝
 
 ╔══════════════════════════════════════╗
 ║            👑 ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ 👑           ║
 ╠══════════════════════════════════════╣
-║ 👨‍💻 Dev    ➜ ɢʜᴏꜱᴛꜱʜᴇʟʟ                 ║
+║ 👨‍💻 Dev    ➜ ❦ ᴍʀ ᴅᴀʀᴋ<\\>ʜᴀᴄᴋᴇʀ 🫟  ║
 ║ 👑 Owner  ➜ ${m.pushName}            ║
 ║ 💎 Stay Legendary • Fast • Premium   ║
 ╚══════════════════════════════════════•`;
@@ -1418,12 +1418,12 @@ ${readMore}
                 forwardingScore: 999,
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
-                    newsletterJid: "120363409431959626@newsletter",
+                    newsletterJid: "0029VbDb8rj2ER6gbPAYh90B@newsletter",
                     newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
                 },
                 externalAdReply: {
                     title: 'ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1',
-                    body: 'POWERED BY BK-BR4ND',
+                    body: 'POWERED BY GhostShell',
                     thumbnail: await getBuffer(imageUrl),
                     sourceUrl: 'https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l',
                     mediaType: 1,
@@ -1988,7 +1988,7 @@ case "botstats": {
     }
 
     const statsMsg = `╔═❒ ⏤͟͟͞͞★
-║ 📊 *BK-BR4ND MD STATS*
+║ 📊 *GhostShell MD STATS*
 ╚═❒ ⏤͟͟͞͞★
 
 ➤ *Total Users*     :  ${totalUsers}
@@ -1996,7 +1996,7 @@ case "botstats": {
 ➤ *Offline*         :  ${totalUsers - liveCount}
 
 ╔═❒ ⏤͟͟͞͞★
-   👑 *POWERED BY BK-BR4ND*
+   👑 *POWERED BY GhostShell*
 ╚═❒ ⏤͟͟͞͞★`;
 
     m.reply(statsMsg);
@@ -2015,7 +2015,7 @@ case "autotyping": {
 
 *Status:* ${global.globalAutoTyping ? "✅ ON (All Chats)" : "❌ OFF"}
 
-💎 *BK-BR4ND MD*`);
+💎 *GhostShell MD*`);
 
     if (args[0].toLowerCase() === "on") {
         global.globalAutoTyping = true;
@@ -2030,12 +2030,12 @@ indicator show hoga!
 
 👥 Groups ✅ | 💬 DMs ✅
 
-💎 *BK-BR4ND MD*`);
+💎 *GhostShell MD*`);
     } else if (args[0].toLowerCase() === "off") {
         global.globalAutoTyping = false;
         m.reply(`❌ *Auto Typing OFF (All Chats)*
 
-💎 *BK-BR4ND MD*`);
+💎 *GhostShell MD*`);
     } else m.reply("*Usage:* .autotyping on/off");
 }
 break;
@@ -2062,7 +2062,7 @@ case "autorecording": {
 
 *Status:* ${global.globalAutoRecording ? "✅ ON (All Chats)" : "❌ OFF"}
 
-💎 *BK-BR4ND MD*`);
+💎 *GhostShell MD*`);
 
     if (args[0].toLowerCase() === "on") {
         global.globalAutoRecording = true;
@@ -2077,12 +2077,12 @@ indicator show hoga!
 
 👥 Groups ✅ | 💬 DMs ✅
 
-💎 *BK-BR4ND MD*`);
+💎 *GhostShell MD*`);
     } else if (args[0].toLowerCase() === "off") {
         global.globalAutoRecording = false;
         m.reply(`❌ *Auto Recording OFF (All Chats)*
 
-💎 *BK-BR4ND MD*`);
+💎 *GhostShell MD*`);
     } else m.reply("*Usage:* .autorecording on/off");
 }
 break;
@@ -2092,16 +2092,16 @@ case "automix":
 case "autorecordtype": {
     if (!usedWithPrefix(m, command, prefix)) return;
     if (!isCreator) return m.reply("❌ Sirf Owner use kar sakta hai!");
-    if (!args[0]) return m.reply(`╔══════════════════╗\n║  🔀 *AUTOMIX* 🔀  ║\n╚══════════════════╝\n\n*Usage:* .automix on/off\n\n*Status:* ${global.globalAutoMix ? "✅ ON (All Chats)" : "❌ OFF"}\n\n🔀 Kabhi typing, kabhi recording — random!\n\n💎 *BK-BR4ND MD*`);
+    if (!args[0]) return m.reply(`╔══════════════════╗\n║  🔀 *AUTOMIX* 🔀  ║\n╚══════════════════╝\n\n*Usage:* .automix on/off\n\n*Status:* ${global.globalAutoMix ? "✅ ON (All Chats)" : "❌ OFF"}\n\n🔀 Kabhi typing, kabhi recording — random!\n\n💎 *GhostShell MD*`);
 
     if (args[0].toLowerCase() === "on") {
         global.globalAutoMix = true;
         global.globalAutoTyping = false;
         global.globalAutoRecording = false;
-        return m.reply(`╔══════════════════╗\n║  ✅ *AUTOMIX ON* ✅  ║\n╚══════════════════╝\n\n🔀 Ab *SABI CHATS* mein kabhi\n⌨️ Typing... kabhi 🎙️ Recording...\nRANDOM show hoga!\n\n👥 Groups ✅ | 💬 DMs ✅\n\n💎 *BK-BR4ND MD*`);
+        return m.reply(`╔══════════════════╗\n║  ✅ *AUTOMIX ON* ✅  ║\n╚══════════════════╝\n\n🔀 Ab *SABI CHATS* mein kabhi\n⌨️ Typing... kabhi 🎙️ Recording...\nRANDOM show hoga!\n\n👥 Groups ✅ | 💬 DMs ✅\n\n💎 *GhostShell MD*`);
     } else if (args[0].toLowerCase() === "off") {
         global.globalAutoMix = false;
-        return m.reply(`❌ *Automix OFF (All Chats)*\n\n💎 *BK-BR4ND MD*`);
+        return m.reply(`❌ *Automix OFF (All Chats)*\n\n💎 *GhostShell MD*`);
     } else return m.reply("*Usage:* .automix on/off");
 }
 break; case 'photoai': {
@@ -2136,7 +2136,7 @@ case "autoreact": {
 
 *Status:* ${getSetting('bot', "autoReact", false) ? "✅ ON (All Chats)" : "❌ OFF"}
 
-💎 *BK-BR4ND MD*`
+💎 *GhostShell MD*`
     );
 
     if (args[0].toLowerCase() === "on") {
@@ -2151,7 +2151,7 @@ per auto react hoga!
 
 👥 Groups ✅ | 💬 DMs ✅
 
-💎 *BK-BR4ND MD*`
+💎 *GhostShell MD*`
         );
     } else if (args[0].toLowerCase() === "off") {
         setSetting('bot', "autoReact", false);
@@ -2162,7 +2162,7 @@ per auto react hoga!
 
 Auto react band ho gaya (All Chats)!
 
-💎 *BK-BR4ND MD*`
+💎 *GhostShell MD*`
         );
     } else m.reply("*Usage:* .autoreact on/off");
 }
@@ -2179,13 +2179,13 @@ case 'antidelete': {
     if (arg === 'on') {
         global.antiDelete = true;
         return await King.sendMessage(m.chat, {
-            image: { url: 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg' },
+            image: { url: 'https://i.ibb.co/1J7V65hM/x.jpg' },
             caption: `╔══════════════════════╗\n║  🛡️ *ANTI DELETE* 🛡️  ║\n╚══════════════════════╝\n\n✅ *Anti-Delete: ON*\n\n📌 All deleted messages from ALL chats will be sent to your DM silently.\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
         }, { quoted: m });
     } else if (arg === 'off') {
         global.antiDelete = false;
         return await King.sendMessage(m.chat, {
-            image: { url: 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg' },
+            image: { url: 'https://i.ibb.co/1J7V65hM/x.jpg' },
             caption: `╔══════════════════════╗\n║  🛡️ *ANTI DELETE* 🛡️  ║\n╚══════════════════════╝\n\n❌ *Anti-Delete: OFF*\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`
         }, { quoted: m });
     } else {
@@ -2447,9 +2447,9 @@ case 'owner': {
         { 
             text: `👑 *Contact The Owner*
 
-WhatsApp: +923710900834
+WhatsApp: +2349014764711
 
-🔗 Telegram: https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l` 
+🔗 Telegram: https://whatsapp.com/channel/0029VbDLBvT89innFHdNZe0s` 
         },
         { quoted: m }
     );
@@ -2457,15 +2457,15 @@ WhatsApp: +923710900834
     // Contact Card
     let vcard = `BEGIN:VCARD
 VERSION:3.0
-FN:BK-BR4ND
-TEL;type=CELL;type=VOICE;waid=923710900834:+923710900834
+FN:GhostShell
+TEL;type=CELL;type=VOICE;waid=2349014764711:+2349014764711
 END:VCARD`;
 
     await King.sendMessage(
         m.chat,
         {
             contacts: {
-                displayName: "BK-BR4ND MD Owner",
+                displayName: "GhostShell MD Owner",
                 contacts: [{ vcard }]
             }
         },
@@ -2484,7 +2484,7 @@ case 'repo': {
 
 🚀 FREE BOT!! 🤖
 
-➪ https://t.me/bkbr4ndmd_bot
+➪ https://t.me/DarkHacker_BanBot
 
 ɢʜᴏꜱᴛꜱʜᴇʟʟ-ᴍɪɴɪ ʙᴏᴛ 🚹. 
 
@@ -3383,7 +3383,7 @@ case "movie": {
         const rt = d.Ratings?.find(r => r.Source === 'Rotten Tomatoes')?.Value || 'N/A';
 
         const msg = `╔══════════════════════════╗
-║  🎬 *BK-BR4ND MOVIE INFO* 🎬  ║
+║  🎬 *GhostShell MOVIE INFO* 🎬  ║
 ╚══════════════════════════╝
 
 ┌─── 🎞️ *MOVIE DETAILS* ───┐
@@ -4307,7 +4307,7 @@ case 'gfx12': {
     const style = command.toUpperCase();
     const apiUrl = `https://api.nexoracle.com/image-creating/${command}?apikey=d0634e61e8789b051e&text1=${encodeURIComponent(text1)}&text2=${encodeURIComponent(text2)}`;
 
-    await sendImage(apiUrl, `BK-BR4ND MD- ${style} Style\n\n🔤 Text 1: ${text1}\n🔡 Text 2: ${text2}`);
+    await sendImage(apiUrl, `GhostShell MD- ${style} Style\n\n🔤 Text 1: ${text1}\n🔡 Text 2: ${text2}`);
   } catch (err) {
     console.error(err);
     reply(`Failed to generate ${command.toUpperCase()} image.`);
@@ -4341,7 +4341,7 @@ case 'dp': {
     const dispNum = targetJid.split('@')[0];
     await King.sendMessage(m.chat, {
         image: { url: ppUrl },
-        caption: `📸 *Profile Picture*\n📱 Number: +${dispNum}\n\n> 👑 *BK-BR4ND*`
+        caption: `📸 *Profile Picture*\n📱 Number: +${dispNum}\n\n> 👑 *GhostShell*`
     }, { quoted: m });
     await m.react('✅');
 }
@@ -4436,7 +4436,7 @@ if (!isCreator) return reply(`This command is restricted to owner only`)
 📌 *Episode:* ${epNumber}
 
 📥 *Downloading... Please wait!*
-BK-BR4ND XD DOWNLOADER ✅
+GhostShell XD DOWNLOADER ✅
         `.trim();
 
         await reply(message);
@@ -5766,7 +5766,7 @@ case 'savestatus': {
                 externalAdReply: {
                     title: "𝗕𝗞-𝗕𝗥𝟰𝗡𝗗 𝗔𝗿𝗰𝗵𝗶𝘃𝗲",
                     body: "Secure Media Storage",
-                    thumbnail: await getBuffer('https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg'), // Optional: Your bot icon
+                    thumbnail: await getBuffer('https://i.ibb.co/1J7V65hM/x.jpg'), // Optional: Your bot icon
                     sourceUrl: "https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l",
                     mediaType: 1,
                     showAdAttribution: true
@@ -7134,7 +7134,7 @@ case 'setfulldp': {
 
     await King.updateProfilePicture(botNumber, resized);
     await m.react('✅');
-    reply('✅ *Bot DP updated!* Full image set without cropping.\n> 👑 *BK-BR4ND*');
+    reply('✅ *Bot DP updated!* Full image set without cropping.\n> 👑 *GhostShell*');
   } catch(e) {
     await m.react('❌');
     reply(`❌ Failed to update DP: ${e.message}`);
@@ -7261,9 +7261,9 @@ case 'alive': case 'runtime': case 'uptime': {
     const secs = totalSeconds % 60;
     const daysOnline = `${days}d ${hours}h ${mins}m ${secs}s`;
     await King.sendMessage(m.chat, {
-        image: { url: 'https://i.postimg.cc/HLJhhBb2/20260613-115018.jpg' },
+        image: { url: 'https://i.ibb.co/1J7V65hM/x.jpg' },
         caption: `╔══════════════════════╗
-║  🔥 *BK-BR4ND MD* 🔥  ║
+║  🔥 *GhostShell MD* 🔥  ║
 ╚══════════════════════╝
 
 ✅ *Bot Is Live!* ✅
@@ -7280,7 +7280,7 @@ case 'alive': case 'runtime': case 'uptime': {
 📢 *Channel:*
 https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l
 
-💎 *BK-BR4ND MD* 💎`,
+💎 *GhostShell MD* 💎`,
     }, { quoted: m });
 }
 break
@@ -7758,7 +7758,7 @@ case 'channel': {
 
 🔗 https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l
 
-✅ Click the link above to follow *BK-BR4ND X MD* for updates, bots, Giveaway's, and more!`)
+✅ Click the link above to follow *GhostShell X MD* for updates, bots, Giveaway's, and more!`)
   }
   break;  
   case 'support': {
@@ -7965,7 +7965,7 @@ case 'stickerthf': case 'steal': case 'stickerwm': case 'take': case 'wm': {
   case 'bkhelp': {
     if (!usedWithPrefix(m, command, prefix)) return;
     const helpText = `
-╭━━━〔 📖 ⚜️ BK-BR4ND MD • HELP GUIDE ⚜️ 〕━━━╮
+╭━━━〔 📖 ⚜️ GhostShell MD • HELP GUIDE ⚜️ 〕━━━╮
 ┃      『 𝗖𝗢𝗠𝗣𝗟𝗘𝗧𝗘 𝗖𝗢𝗠𝗠𝗔𝗡𝗗 𝗚𝗨𝗜𝗗𝗘 』
 ┃        💎 Fast • Simple • Premium 💎
 ╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯
@@ -8296,7 +8296,7 @@ ${readMore}
 ┃⬡ *${prefix}autobio <text>*
 ┃➜ WhatsApp Bio automatically
 ┃   update hoti rahegi.
-┃💡 ${prefix}autobio BK-BR4ND Active 🔥
+┃💡 ${prefix}autobio GhostShell Active 🔥
 
 ╚══════════════════════════════════════╝
 
@@ -8375,7 +8375,7 @@ ${readMore}
 ┃⬡ *${prefix}creategroup <name>*
 ┃➜ Naya WhatsApp Group banao.
 ┃💡 Misal:
-┃   ${prefix}creategroup BK-BR4ND Fan Club
+┃   ${prefix}creategroup GhostShell Fan Club
 
 ╚══════════════════════════════════════╝
 
@@ -8504,7 +8504,7 @@ ${readMore}
 
 ┃⬡ *${prefix}logomaker <text>*
 ┃➜ Professional Logo banao.
-┃💡 ${prefix}logomaker BK-BR4ND
+┃💡 ${prefix}logomaker GhostShell
 
 ┃⬡ *${prefix}neonglitch <text>*
 ┃➜ Neon Glitch Text Effect.
@@ -8668,9 +8668,9 @@ ${readMore}
 ╠══════════════════════════════════════╣
 ║ 👨‍💻 Developer ➜ ɢʜᴏꜱᴛꜱʜᴇʟʟ              ║
 ║ 👑 Owner     ➜ ${m.pushName}         ║
-║ 💎 Powered By BK-BR4ND               ║
+║ 💎 Powered By GhostShell               ║
 ║ ⚡ Fast • Stable • Premium           ║
-║ 🛡️ Thanks For Using BK-BR4ND MD      ║
+║ 🛡️ Thanks For Using GhostShell MD      ║
 ╚══════════════════════════════════════•`;
 
 
@@ -8710,7 +8710,7 @@ ${readMore}
 📌 *Automatic 170 tak react karega!*
 📌 *Link post ka hona chahiye (number ke saath)*
 
-💎 *BK-BR4ND MD*`
+💎 *GhostShell MD*`
         }, { quoted: m });
     }
 
@@ -8768,7 +8768,7 @@ ${readMore}
 ❌ Failed: ${failed}
 👥 Total Sessions Used: ${pairedUsers.length}
 
-> 👑 *BK-BR4ND*`
+> 👑 *GhostShell*`
     }, { quoted: m });
 }
 break;
@@ -10169,7 +10169,7 @@ if (!usedWithPrefix(m, command, prefix)) return;
 }
  
 // ============================================================
-// ✅ NEW COMMANDS — BK-BR4ND MD
+// ✅ NEW COMMANDS — GhostShell MD
 // ============================================================
 
 // ── moviestream: sirf streaming/download links ──
@@ -10259,7 +10259,7 @@ case 'headlines': {
         }
 
         if (!articles.length) {
-            return reply(`📰 *BK-BR4ND NEWS — ${topic.toUpperCase()}*\n\n❌ Abhi news load nahi ho sakhi. Thodi der baad try karo ya seedha khoolo:\n🔗 https://dawn.com\n🔗 https://bbc.com/news\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`);
+            return reply(`📰 *GhostShell NEWS — ${topic.toUpperCase()}*\n\n❌ Abhi news load nahi ho sakhi. Thodi der baad try karo ya seedha khoolo:\n🔗 https://dawn.com\n🔗 https://bbc.com/news\n\n> ᴘᴏᴡᴇʀᴇᴅ ʙʏ ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`);
         }
 
         let newsText = `╔══════════════════════════╗\n║  📰 *LATEST NEWS — ${topic.toUpperCase()}*  ║\n╚══════════════════════════╝\n\n`;
@@ -10489,14 +10489,14 @@ case 'broadcast':
 case 'bc': {
     if (!usedWithPrefix(m, command, prefix)) return;
     if (!isCreator) return reply('❌ Sirf Owner yeh command use kar sakta hai!');
-    if (!text) return reply(`📢 *Usage:* ${prefix}broadcast <message>\nMisal: ${prefix}broadcast Salam sab ko! BK-BR4ND MD update aa gaya!`);
+    if (!text) return reply(`📢 *Usage:* ${prefix}broadcast <message>\nMisal: ${prefix}broadcast Salam sab ko! GhostShell MD update aa gaya!`);
     try {
         await King.sendMessage(from, { react: { text: '📢', key: m.key } });
         // Get all chats
         const chats = await King.groupFetchAllParticipating().catch(() => {});
         const groupJids = chats ? Object.keys(chats) : [];
         let sent = 0, failed = 0;
-        const bcMsg = `📢 *BK-BR4ND BROADCAST*\n\n${text}\n\n> ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
+        const bcMsg = `📢 *GhostShell BROADCAST*\n\n${text}\n\n> ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1`;
         for (const jid of groupJids) {
             try {
                 await King.sendMessage(jid, { text: bcMsg });
@@ -10558,7 +10558,7 @@ case 'autochreact': {
 ✅ Ab jab bhi is channel pe naya post aayega, *automatically 1000 reacts* ho jayenge!
 
 📌 Remove karne ke liye: ${prefix}removechreactions
-> 👑 *BK-BR4ND*`);
+> 👑 *GhostShell*`);
 }
 break;
 
@@ -10577,7 +10577,7 @@ case 'delchreact': {
     if (!autoRx2[delJid]) return reply('❌ Yeh channel registered nahi hai!');
     delete autoRx2[delJid];
     fs.writeFileSync('./nexstore/autoReactions.json', JSON.stringify(autoRx2, null, 2));
-    reply(`✅ *Auto-react removed!*\n\nChannel: ${delJid}\n\nAb is channel pe auto-react nahi hoga.\n> 👑 *BK-BR4ND*`);
+    reply(`✅ *Auto-react removed!*\n\nChannel: ${delJid}\n\nAb is channel pe auto-react nahi hoga.\n> 👑 *GhostShell*`);
 }
 break;
 
@@ -10594,9 +10594,9 @@ case 'autolike': {
     autoSett[alNum].autolike = (alAction === 'on');
     fs.writeFileSync('./allfunc/autoSettings.json', JSON.stringify(autoSett, null, 2));
     if (alAction === 'on') {
-        reply(`✅ *Auto Like ON!*\n\nAb har incoming DM message pe automatically ❤️ react hoga!\n> 👑 *BK-BR4ND*`);
+        reply(`✅ *Auto Like ON!*\n\nAb har incoming DM message pe automatically ❤️ react hoga!\n> 👑 *GhostShell*`);
     } else {
-        reply(`❌ *Auto Like OFF*\n\nAuto ❤️ react band ho gaya.\n> 👑 *BK-BR4ND*`);
+        reply(`❌ *Auto Like OFF*\n\nAuto ❤️ react band ho gaya.\n> 👑 *GhostShell*`);
     }
 }
 break;
@@ -10617,9 +10617,9 @@ case 'autoblueread': {
     // Also update the global flag used by the existing autoread system
     global.autoreadStatus = (asAction === 'on');
     if (asAction === 'on') {
-        reply(`✅ *Auto Seen ON!*\n\nAb saare messages automatically *seen* (blue tick) ho jayenge!\n> 👑 *BK-BR4ND*`);
+        reply(`✅ *Auto Seen ON!*\n\nAb saare messages automatically *seen* (blue tick) ho jayenge!\n> 👑 *GhostShell*`);
     } else {
-        reply(`❌ *Auto Seen OFF*\n\nAuto blue tick band ho gaya.\n> 👑 *BK-BR4ND*`);
+        reply(`❌ *Auto Seen OFF*\n\nAuto blue tick band ho gaya.\n> 👑 *GhostShell*`);
     }
 }
 break;
@@ -10632,7 +10632,7 @@ case 'giveprem': {
     if (!isCreator) return reply('❌ Sirf Owner yeh command use kar sakta hai!');
 
     const premParts = text.trim().split(/\s+/);
-    if (premParts.length < 2) return reply(`📌 *Usage:* ${prefix}addprem <number> <duration>\n\n*Duration examples:*\n• 1d = 1 din\n• 7d = 1 hafte\n• 14d = 2 hafte\n• 30d = 1 mahina\n• 150d = 5 mahine\n• 1w = 1 hafte\n• 1m = 1 mahina\n\n*Misal:* ${prefix}addprem 923001234567 7d\n\n> 👑 *BK-BR4ND*`);
+    if (premParts.length < 2) return reply(`📌 *Usage:* ${prefix}addprem <number> <duration>\n\n*Duration examples:*\n• 1d = 1 din\n• 7d = 1 hafte\n• 14d = 2 hafte\n• 30d = 1 mahina\n• 150d = 5 mahine\n• 1w = 1 hafte\n• 1m = 1 mahina\n\n*Misal:* ${prefix}addprem 923001234567 7d\n\n> 👑 *GhostShell*`);
 
     const premNum = premParts[0].replace(/[^0-9]/g, '');
     const premDurStr = premParts[1].toLowerCase();
@@ -10662,12 +10662,12 @@ case 'giveprem': {
 📅 *Added:* ${premAddedDate}
 ⌛ *Expires:* ${premDisplayDate}
 
-> 👑 *BK-BR4ND*`);
+> 👑 *GhostShell*`);
 
     // Notify the premium user on WhatsApp
     try {
         await King.sendMessage(premNum + '@s.whatsapp.net', {
-            text: `🎉 *Congratulations!*\n\nAapko *BK-BR4ND Premium* mil gaya! 💎\n\n⏰ *Duration:* ${premDays} din\n📅 *Added On:* ${premAddedDate}\n⌛ *Expires:* ${premDisplayDate}\n\nAb aap premium features use kar sakte hain!\nType *.menu* to explore.\n\n> 👑 *BK-BR4ND*`
+            text: `🎉 *Congratulations!*\n\nAapko *GhostShell Premium* mil gaya! 💎\n\n⏰ *Duration:* ${premDays} din\n📅 *Added On:* ${premAddedDate}\n⌛ *Expires:* ${premDisplayDate}\n\nAb aap premium features use kar sakte hain!\nType *.menu* to explore.\n\n> 👑 *GhostShell*`
         });
     } catch(_) {}
 }
@@ -10686,7 +10686,7 @@ case 'unprem': {
     if (!premData2[delPremNum]) return reply(`❌ +${delPremNum} premium list mein nahi hai!`);
     delete premData2[delPremNum];
     fs.writeFileSync('./allfunc/premiumData.json', JSON.stringify(premData2, null, 2));
-    reply(`✅ *Premium removed!*\n\n📱 +${delPremNum} ka premium remove ho gaya.\n\n> 👑 *BK-BR4ND*`);
+    reply(`✅ *Premium removed!*\n\n📱 +${delPremNum} ka premium remove ho gaya.\n\n> 👑 *GhostShell*`);
 }
 break;
 
@@ -10699,7 +10699,7 @@ case 'premiumlist': {
     let premData3 = {};
     try { premData3 = JSON.parse(fs.readFileSync('./allfunc/premiumData.json', 'utf-8')); } catch(_) {}
     const entries = Object.entries(premData3);
-    if (!entries.length) return reply('💎 Abhi koi premium user nahi hai.\n\n> 👑 *BK-BR4ND*');
+    if (!entries.length) return reply('💎 Abhi koi premium user nahi hai.\n\n> 👑 *GhostShell*');
     const now = new Date();
     const activeList = entries.filter(([,v]) => new Date(v.expires) > now);
     const expiredList = entries.filter(([,v]) => new Date(v.expires) <= now);
@@ -10715,7 +10715,7 @@ case 'premiumlist': {
         listMsg += `\n❌ *Expired (${expiredList.length}):*\n`;
         expiredList.forEach(([num], i) => { listMsg += `${i+1}. +${num}\n`; });
     }
-    listMsg += `\n> 👑 *BK-BR4ND*`;
+    listMsg += `\n> 👑 *GhostShell*`;
     reply(listMsg);
 }
 break;
@@ -10730,11 +10730,11 @@ case 'premstatus': {
     const myNum = m.sender.replace(/[^0-9]/g, '');
     const myEntry = premData4[myNum];
     if (!myEntry || new Date(myEntry.expires) <= new Date()) {
-        return reply(`❌ *Aapke paas Premium nahi hai!*\n\n┌─── 💰 *PREMIUM PRICES* ───┐\n│ ⏰ 1 Week   → *Rs 300*\n│ ⏰ 2 Weeks  → *Rs 500*\n│ ⏰ 1 Month  → *Rs 700*\n│ ⏰ 5 Months → *Rs 2500*\n└────────────────────────────┘\n\n📲 wa.me/${_ownerNumPrem}\n\n> 👑 *BK-BR4ND*`);
+        return reply(`❌ *Aapke paas Premium nahi hai!*\n\n┌─── 💰 *PREMIUM PRICES* ───┐\n│ ⏰ 1 Week   → *Rs 300*\n│ ⏰ 2 Weeks  → *Rs 500*\n│ ⏰ 1 Month  → *Rs 700*\n│ ⏰ 5 Months → *Rs 2500*\n└────────────────────────────┘\n\n📲 wa.me/${_ownerNumPrem}\n\n> 👑 *GhostShell*`);
     }
     const expDate = new Date(myEntry.expires).toLocaleDateString('en-GB', { day:'2-digit', month:'short', year:'numeric' });
     const daysLeft = Math.ceil((new Date(myEntry.expires) - new Date()) / (1000 * 60 * 60 * 24));
-    reply(`╔══════════════════════════╗\n║  💎 *YOUR PREMIUM* 💎  ║\n╚══════════════════════════╝\n\n✅ *Status:* Active\n📅 *Added:* ${myEntry.addedAt}\n⌛ *Expires:* ${expDate}\n⏰ *Days Left:* ${daysLeft} din\n\n> 👑 *BK-BR4ND*`);
+    reply(`╔══════════════════════════╗\n║  💎 *YOUR PREMIUM* 💎  ║\n╚══════════════════════════╝\n\n✅ *Status:* Active\n📅 *Added:* ${myEntry.addedAt}\n⌛ *Expires:* ${expDate}\n⏰ *Days Left:* ${daysLeft} din\n\n> 👑 *GhostShell*`);
 }
 break;
 
