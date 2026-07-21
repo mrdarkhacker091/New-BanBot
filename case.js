@@ -271,7 +271,7 @@ const reply = (teks) => {
             isForwarded: true,
             forwardedNewsletterMessageInfo: {
                 newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
-                newsletterJid: "0029VbDb8rj2ER6gbPAYh90B@newsletter", // Updated JID
+                newsletterJid: "120363410111977306@newsletter", // Updated JID
             },
         }
     }, { quoted: m });
@@ -284,7 +284,7 @@ async function sendImage(imageUrl, caption) {
       forwardingScore: 2,
       isForwarded: true,
       forwardedNewsletterMessageInfo: {
-        newsletterJid: "0029VbDb8rj2ER6gbPAYh90B@newsletter",
+        newsletterJid: "120363429485642776@newsletter",
         newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
       }
     }
@@ -1223,14 +1223,14 @@ ${readMore}
 ┃⬡ ${prefix}openai
 ┃⬡ ${prefix}google
 ┃⬡ ${prefix}triviaai
-╚══════════════════════════════╝
+╚═══════════════════════════╝
 
 ╔═══❖══〔 🎨 ᴀɪ ɪᴍᴀɢᴇ 〕══❖═╗
 ┃⬡ ${prefix}photoai
 ┃⬡ ${prefix}image
 ┃⬡ ${prefix}realistic
 ┃⬡ ${prefix}flux
-╚═══════════════════════════════╝
+╚═══════════════════════════╝
 
 ╔══❖═〔 📥 ᴅᴏᴡɴʟᴏᴀᴅᴇʀ 〕══❖══╗
 ┃⬡ ${prefix}song
@@ -1248,7 +1248,7 @@ ${readMore}
 ┃⬡ ${prefix}mediafire
 ┃⬡ ${prefix}apk
 ┃⬡ ${prefix}video
-╚════════════════════════════════╝
+╚════════════════════════════╝
 
 ╔══❖═══〔 🛡️ ᴀɴᴛɪ ꜱʏꜱᴛᴇᴍ 〕══❖═╗
 ┃⬡ ${prefix}antidelete on/off
@@ -1256,7 +1256,7 @@ ${readMore}
 ┃⬡ ${prefix}antibadword
 ┃⬡ ${prefix}antibot
 ┃⬡ ${prefix}groupwel on/off
-╚════════════════════════════════╝
+╚═══════════════════════════╝
 
 ╔══❖══〔 👁️ ᴀɴᴛɪ ᴠɪᴇᴡᴏɴᴄᴇ 〕══❖══╗
 ┃⬡ ${prefix}vv
@@ -1277,7 +1277,7 @@ ${readMore}
 ┃⬡ ${prefix}automix on/off 🔀
 ┃⬡ ${prefix}autoreply on/off 💬
 ┃⬡ ${prefix}autobio on/off 📝
-╚═════════════════════════════╝
+╚═══════════════════════════╝
 
 ╔══❖══〔 💾 ꜱᴛᴀᴛᴜꜱ ꜱᴀᴠᴇʀ 〕══❖══╗
 ┃⬡ ${prefix}save
@@ -1288,7 +1288,7 @@ ${readMore}
 ┃⬡ Emoji :
 ┃   ❤️ ✦ 😶 ✦ 💯 ✦ 😞 ✦ 🥀 ✦ 🤯 ✦ ☠️
 ┃   🌝 ✦ 🥵 ✦ 💋 ✦ 👍 ✦ 🌚 ✦ 😩
-╚═══════════════════════════════╝
+╚════════════════════════════╝
 
 ╔═❖════〔 🎵 ᴀᴜᴅɪᴏ ꜰx 〕══❖═╗
 ┃⬡ ${prefix}blown
@@ -1366,7 +1366,7 @@ ${readMore}
 ┃⬡ ${prefix}luxurygold
 ┃⬡ ${prefix}galaxystyle
 ┃⬡ ${prefix}remini
-╚═══════════════════════════════╝
+╚════════════════════════════╝
 
 ╔═══❖═〔 😂 ꜰᴜɴ 〕═══❖═══╗
 ┃⬡ ${prefix}joke
@@ -1390,7 +1390,7 @@ ${readMore}
 ┃⬡ ${prefix}ban
 ┃⬡ ${prefix}unban
 ┃⬡ ${prefix}broadcast
-╚═══════════════════════════════╝
+╚══════════════════════════╝
 
 ╔═══❖══〔 📢 ᴄʜᴀɴɴᴇʟ ʀᴇᴀᴄᴛ 〕═❖╗
 ┃⬡ ${prefix}chreact <link>
@@ -1418,7 +1418,7 @@ ${readMore}
                 forwardingScore: 999,
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
-                    newsletterJid: "0029VbDb8rj2ER6gbPAYh90B@newsletter",
+                    newsletterJid: "120363410111977306@newsletter",
                     newsletterName: "ɢʜᴏꜱᴛꜱʜᴇʟʟ ᴍᴅ ᴠ1",
                 },
                 externalAdReply: {
